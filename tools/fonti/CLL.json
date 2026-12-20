@@ -1,0 +1,726 @@
+{
+ "url": "https://www.speedcubedb.com/a/2x2/CLL",
+ "preso": "2026-12-06",
+ "casi": [
+  {
+   "caso": "CLL AS 1",
+   "gruppo": "AS",
+   "algoritmi": [
+    {
+     "alg": "y R U2 R' U' R U' R'",
+     "voti": 36
+    },
+    {
+     "alg": "R' U' R U' R' U2 R",
+     "voti": 14
+    },
+    {
+     "alg": "y2 L' U' L U' L' U2 L",
+     "voti": 13
+    }
+   ]
+  },
+  {
+   "caso": "CLL AS 2",
+   "gruppo": "AS",
+   "algoritmi": [
+    {
+     "alg": "R U2 R' F R' F' R U' R U' R'",
+     "voti": 17
+    },
+    {
+     "alg": "y2 R' U R U' R2 F R F' R U R' U' R",
+     "voti": 11
+    },
+    {
+     "alg": "L' U' L U' L F' L' F L' U2 L",
+     "voti": 6
+    }
+   ]
+  },
+  {
+   "caso": "CLL AS 3",
+   "gruppo": "AS",
+   "algoritmi": [
+    {
+     "alg": "y2 F' L F L' U2 L' U2 L",
+     "voti": 20
+    },
+    {
+     "alg": "R' U L U' R U L'",
+     "voti": 6
+    },
+    {
+     "alg": "y2 F' R U R' U2 R' F2 R",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "CLL AS 4",
+   "gruppo": "AS",
+   "algoritmi": [
+    {
+     "alg": "y2 R' F R F' R U R'",
+     "voti": 11
+    },
+    {
+     "alg": "U2 L' U R U' L U R'",
+     "voti": 2
+    },
+    {
+     "alg": "y2 L' U L F' R U R'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "CLL AS 5",
+   "gruppo": "AS",
+   "algoritmi": [
+    {
+     "alg": "y2 R U2 R' U2 R' F R F'",
+     "voti": 16
+    },
+    {
+     "alg": "L U2 L' U2 x' L' U L U'",
+     "voti": 0
+    },
+    {
+     "alg": "x' R U2 R' F2 R' F R U'",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "CLL AS 6",
+   "gruppo": "AS",
+   "algoritmi": [
+    {
+     "alg": "y' R U2 R' U' R U' R' F R' F' R U R U' R' U'",
+     "voti": 10
+    },
+    {
+     "alg": "R2 F' U' R2 F' R2 U F R2",
+     "voti": 7
+    },
+    {
+     "alg": "R2 F R U2 R U' R' U2 F' R",
+     "voti": 6
+    }
+   ]
+  },
+  {
+   "caso": "CLL H 1",
+   "gruppo": "H",
+   "algoritmi": [
+    {
+     "alg": "F R2 U' R2 U' R2 U R2 F'",
+     "voti": 41
+    },
+    {
+     "alg": "F R U' R' U R U2 R' U' R U R' U' F'",
+     "voti": 3
+    },
+    {
+     "alg": "y' R' U2 R y R' U R' U' R U' R",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "CLL H 2",
+   "gruppo": "H",
+   "algoritmi": [
+    {
+     "alg": "R U R' U R U R' F R' F' R",
+     "voti": 25
+    },
+    {
+     "alg": "y2 R' F' R U' R' F' R F' R U R'",
+     "voti": 3
+    },
+    {
+     "alg": "R U R' U R U L' U R' U' L",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "CLL H 3",
+   "gruppo": "H",
+   "algoritmi": [
+    {
+     "alg": "y F R U R' U' R U R' U' R U R' U' F'",
+     "voti": 15
+    },
+    {
+     "alg": "y x' U2 R U2 R2 F2 R U2 x",
+     "voti": 11
+    },
+    {
+     "alg": "R U' R' F R' F' R2 U' R' F R' F' R",
+     "voti": 9
+    }
+   ]
+  },
+  {
+   "caso": "CLL H 4",
+   "gruppo": "H",
+   "algoritmi": [
+    {
+     "alg": "y R2 U2 R' U2 R2",
+     "voti": 24
+    },
+    {
+     "alg": "y R2 U2 R U2 R2",
+     "voti": 10
+    },
+    {
+     "alg": "R U R' U R U' R' U R U2 R'",
+     "voti": 5
+    }
+   ]
+  },
+  {
+   "caso": "CLL L 1",
+   "gruppo": "L",
+   "algoritmi": [
+    {
+     "alg": "y R U2 R' F' R U2 R' U R' F2 R",
+     "voti": 15
+    },
+    {
+     "alg": "y R' U' R U2 R' F R' F' R U' R",
+     "voti": 11
+    },
+    {
+     "alg": "R' F' R U R' U' R' F R2 U' R' U2 R",
+     "voti": 6
+    }
+   ]
+  },
+  {
+   "caso": "CLL L 2",
+   "gruppo": "L",
+   "algoritmi": [
+    {
+     "alg": "y2 R U2 R2 F2 R U R' F2 R F'",
+     "voti": 9
+    },
+    {
+     "alg": "R U' R' U R U' R' F R' F' R2 U R'",
+     "voti": 5
+    },
+    {
+     "alg": "R' U2 R' U' F R2 F' U R2",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "CLL L 3",
+   "gruppo": "L",
+   "algoritmi": [
+    {
+     "alg": "y2 R' U R' U2 R U' R' U R U' R2",
+     "voti": 16
+    },
+    {
+     "alg": "y2 R2 U' R U2 R' U2 R U' R2",
+     "voti": 5
+    },
+    {
+     "alg": "y' R U R' U R U' R' U R U' R' U R U2 R'",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "CLL L 4",
+   "gruppo": "L",
+   "algoritmi": [
+    {
+     "alg": "y R U2 R2 F R F' R U2 R'",
+     "voti": 12
+    },
+    {
+     "alg": "R U2 R' F R' F' R2 U2 R'",
+     "voti": 3
+    },
+    {
+     "alg": "y2 R U R' L' U2 R U R' U2 L",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "CLL L 5",
+   "gruppo": "L",
+   "algoritmi": [
+    {
+     "alg": "y F R' F' R U R U' R'",
+     "voti": 11
+    },
+    {
+     "alg": "y F R' F' U' R' U R",
+     "voti": 1
+    },
+    {
+     "alg": "y F' U R U' R' F2 R U' R'",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "CLL L 6",
+   "gruppo": "L",
+   "algoritmi": [
+    {
+     "alg": "y2 F' R U R' U' R' F R",
+     "voti": 7
+    },
+    {
+     "alg": "y F R U' R' U' R U R' F'",
+     "voti": 4
+    },
+    {
+     "alg": "R U R U' R' F R' F'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "CLL Pi 1",
+   "gruppo": "Pi",
+   "algoritmi": [
+    {
+     "alg": "y F R' F' R U2 R U' R' U R U2 R'",
+     "voti": 21
+    },
+    {
+     "alg": "R' F2 R F' U2 R U' R' U' F",
+     "voti": 8
+    },
+    {
+     "alg": "U F U R U' R' U R U' R2 F' R U R U' R'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "CLL Pi 2",
+   "gruppo": "Pi",
+   "algoritmi": [
+    {
+     "alg": "R U2 R' U' R U R' U2 R' F R F'",
+     "voti": 15
+    },
+    {
+     "alg": "y F' R U R' U2 R' F R U' R' F2 R",
+     "voti": 2
+    },
+    {
+     "alg": "R U R' U' R' F R2 U R' U' R U R' U' F'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "CLL Pi 3",
+   "gruppo": "Pi",
+   "algoritmi": [
+    {
+     "alg": "y F R2 U' R2 U R2 U R2 F'",
+     "voti": 21
+    },
+    {
+     "alg": "y' R U' R U' R' U R' F R2 F'",
+     "voti": 3
+    },
+    {
+     "alg": "y2 F R' F' R U2 F R' F' R2 U2 R'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "CLL Pi 4",
+   "gruppo": "Pi",
+   "algoritmi": [
+    {
+     "alg": "y2 R' F R F' R U' R' U' R U' R'",
+     "voti": 13
+    },
+    {
+     "alg": "R U' R' F R' F R U R' F R",
+     "voti": 6
+    },
+    {
+     "alg": "R U' R' F L' U L U L' U L",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "CLL Pi 5",
+   "gruppo": "Pi",
+   "algoritmi": [
+    {
+     "alg": "y' R' U' R' F R F' R U' R' U2 R",
+     "voti": 7
+    },
+    {
+     "alg": "R2 U R' U' F R F' R U' R2",
+     "voti": 4
+    },
+    {
+     "alg": "U' R' U' R' F R F' R U' R' U2 R",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "CLL Pi 6",
+   "gruppo": "Pi",
+   "algoritmi": [
+    {
+     "alg": "F R U R' U' R U R' U' F'",
+     "voti": 13
+    },
+    {
+     "alg": "R U' R2 U R2 U R2 U' R",
+     "voti": 11
+    },
+    {
+     "alg": "R' U R2 U' R2 U' R2 U R'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "CLL Sune 1",
+   "gruppo": "Sune",
+   "algoritmi": [
+    {
+     "alg": "L' U2 L U2 L F' L' F",
+     "voti": 20
+    },
+    {
+     "alg": "y2 R' U2 R U2 R B' R' B",
+     "voti": 3
+    },
+    {
+     "alg": "R' F2 R U2 R U' R' F",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "CLL Sune 2",
+   "gruppo": "Sune",
+   "algoritmi": [
+    {
+     "alg": "R U R' U' R' F R F' R U R' U R U2 R'",
+     "voti": 4
+    },
+    {
+     "alg": "R U2 R' F R U2 R' U R U' R' F",
+     "voti": 3
+    },
+    {
+     "alg": "y2 R U' R U' R' U R' U' y R U' R'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "CLL Sune 3",
+   "gruppo": "Sune",
+   "algoritmi": [
+    {
+     "alg": "R U' R' F R' F' R",
+     "voti": 7
+    },
+    {
+     "alg": "R U' R' F L' U' L",
+     "voti": 2
+    },
+    {
+     "alg": "L F' L' F L' U' L",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "CLL Sune 4",
+   "gruppo": "Sune",
+   "algoritmi": [
+    {
+     "alg": "F R' F' R U2 R U2 R'",
+     "voti": 5
+    },
+    {
+     "alg": "y2 x' U R' F' R F2 R U2 R'",
+     "voti": 0
+    },
+    {
+     "alg": "y R U' R' F R' F2 R U R U' R' F",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "CLL Sune 5",
+   "gruppo": "Sune",
+   "algoritmi": [
+    {
+     "alg": "y2 R U R' U R' F R F' R U2 R'",
+     "voti": 9
+    },
+    {
+     "alg": "U2 R U R' U R' F R F' R U2 R'",
+     "voti": 4
+    },
+    {
+     "alg": "R U R' U' R' F R F' R U' R' F R' F' R",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "CLL Sune 6",
+   "gruppo": "Sune",
+   "algoritmi": [
+    {
+     "alg": "R U R' U R U2 R'",
+     "voti": 16
+    },
+    {
+     "alg": "R U R2 U' R2 U R",
+     "voti": 1
+    },
+    {
+     "alg": "y' R' U2 R U R' U R",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "CLL T 1",
+   "gruppo": "T",
+   "algoritmi": [
+    {
+     "alg": "y' R U R' U' R' F R F'",
+     "voti": 20
+    },
+    {
+     "alg": "y2 R' U' R U F R F'",
+     "voti": 2
+    },
+    {
+     "alg": "U' x L U R' U' L' U R U' x'",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "CLL T 2",
+   "gruppo": "T",
+   "algoritmi": [
+    {
+     "alg": "y L' U' L U L F' L' F",
+     "voti": 9
+    },
+    {
+     "alg": "y R' F' R U R U' R' F",
+     "voti": 4
+    },
+    {
+     "alg": "R U R' U' y L' U' L",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "CLL T 3",
+   "gruppo": "T",
+   "algoritmi": [
+    {
+     "alg": "F U' R U2 R' U' F2 R U R'",
+     "voti": 17
+    },
+    {
+     "alg": "y R U2 R2 F R F' R U' R' U R U2 R'",
+     "voti": 8
+    },
+    {
+     "alg": "y2 R U F R' F' R U2 R U2 R2",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "CLL T 4",
+   "gruppo": "T",
+   "algoritmi": [
+    {
+     "alg": "R' U R U2 R2 F' R U' R' F2 R2",
+     "voti": 14
+    },
+    {
+     "alg": "y R' U R' F U' R U F2 R2",
+     "voti": 4
+    },
+    {
+     "alg": "y2 R' U R' U2 R U2 R' U R2 U' R'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "CLL T 5",
+   "gruppo": "T",
+   "algoritmi": [
+    {
+     "alg": "y2 F R U R' U' R U' R' U' R U R' F'",
+     "voti": 10
+    },
+    {
+     "alg": "y' R U R' U' R U' R' F' U' F R U R'",
+     "voti": 5
+    },
+    {
+     "alg": "y R U R' U2 R U R' U R' F R F'",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "CLL T 6",
+   "gruppo": "T",
+   "algoritmi": [
+    {
+     "alg": "R' U R U2 R2 F R F' R",
+     "voti": 16
+    },
+    {
+     "alg": "U2 y z R U R' U' R' F R2 U' R' U' R U R' F'",
+     "voti": 1
+    },
+    {
+     "alg": "y2 R U' R' U2 L2 F' L' U L'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "CLL U 1",
+   "gruppo": "U",
+   "algoritmi": [
+    {
+     "alg": "y' F R U R' U' F'",
+     "voti": 15
+    },
+    {
+     "alg": "y F U R U' R' F'",
+     "voti": 4
+    },
+    {
+     "alg": "R' F' U' F U R",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "CLL U 2",
+   "gruppo": "U",
+   "algoritmi": [
+    {
+     "alg": "R' U' R2 U R' U2 R U2 R' U R'",
+     "voti": 8
+    },
+    {
+     "alg": "y' R2 F2 R U R' F R2 U2 R' U' R",
+     "voti": 8
+    },
+    {
+     "alg": "R' F U' R U' R' U2 F2 R",
+     "voti": 8
+    }
+   ]
+  },
+  {
+   "caso": "CLL U 3",
+   "gruppo": "U",
+   "algoritmi": [
+    {
+     "alg": "y2 F R U R' U2 F' R U' R' F",
+     "voti": 12
+    },
+    {
+     "alg": "R' F R U' R' U' R U R' F' R U R' U' R' F R F' R",
+     "voti": 4
+    },
+    {
+     "alg": "y' R U2 R U' R' F R' F2 U' F",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "CLL U 4",
+   "gruppo": "U",
+   "algoritmi": [
+    {
+     "alg": "y' F R' F' R U' R U' R' U2 R U' R'",
+     "voti": 14
+    },
+    {
+     "alg": "F R U' R' U R U R' U R U' R' F'",
+     "voti": 4
+    },
+    {
+     "alg": "y F' R U R' U' R' F R2 U R' U R U2 R'",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "CLL U 5",
+   "gruppo": "U",
+   "algoritmi": [
+    {
+     "alg": "R U' R2 F R F' R U R' U' R U R'",
+     "voti": 7
+    },
+    {
+     "alg": "y2 R U2 R' U R' F2 R F' R' F2 R",
+     "voti": 3
+    },
+    {
+     "alg": "R2 D' R U2 R' D R U2 R",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "CLL U 6",
+   "gruppo": "U",
+   "algoritmi": [
+    {
+     "alg": "R' U R' F R F' R U2 R' U R",
+     "voti": 12
+    },
+    {
+     "alg": "L' U L2 F' L' F L' U' L U L' U' L",
+     "voti": 2
+    },
+    {
+     "alg": "R' F R2 U' R' F R' F' R U R' F' R",
+     "voti": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+# build
+.gradle/
+/build/
+/app/build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+# firma: il keystore NON si versiona e NON si cancella mai
+.signing/
+*.jks
+*.keystore
+keystore.properties
+# prove locali
+tests/out/
+node_modules/
+package-lock.json
+*.part

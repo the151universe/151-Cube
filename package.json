@@ -1,0 +1,11 @@
+{
+  "name": "151-cube",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/run.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  }
+}

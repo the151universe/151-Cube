@@ -1,0 +1,710 @@
+{
+ "url": "https://www.speedcubedb.com/a/2x2/EG2",
+ "preso": "2026-12-06",
+ "casi": [
+  {
+   "caso": "EG2 AS 1",
+   "gruppo": "AS",
+   "algoritmi": [
+    {
+     "alg": "F R2 U R' U2 R U R2 U F'",
+     "voti": 5
+    },
+    {
+     "alg": "U2 R' U2 R2 U' R' U R' F R F R2",
+     "voti": 1
+    },
+    {
+     "alg": "x U' R2 F R2 F' U R' U2 R' U x'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 AS 2",
+   "gruppo": "AS",
+   "algoritmi": [
+    {
+     "alg": "R' U' R U' R' U2 R' F2 R2",
+     "voti": 5
+    },
+    {
+     "alg": "y2 L' U' L U' L' U2 L' F2 R2",
+     "voti": 1
+    },
+    {
+     "alg": "U2 R' F' R U' R' F2 R' F2 R2",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 AS 3",
+   "gruppo": "AS",
+   "algoritmi": [
+    {
+     "alg": "U2 R' F R F' R U R B2 R2",
+     "voti": 2
+    },
+    {
+     "alg": "U2 L' U R U' L U R B2 R2",
+     "voti": 0
+    },
+    {
+     "alg": "y2 L' U L F' R U R B2 R2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 AS 4",
+   "gruppo": "AS",
+   "algoritmi": [
+    {
+     "alg": "U2 F' L F L' U2 L' U2 L' B2 L2",
+     "voti": 2
+    },
+    {
+     "alg": "y' R' U R' F R2 F R2 F'",
+     "voti": 1
+    },
+    {
+     "alg": "y2 F' R U R' U2 R' F2 R' F2 R2",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 AS 5",
+   "gruppo": "AS",
+   "algoritmi": [
+    {
+     "alg": "R' U' R U' R' U' R' F2 R F' R",
+     "voti": 3
+    },
+    {
+     "alg": "y2 F R F' U R2 F' R U' R",
+     "voti": 2
+    },
+    {
+     "alg": "y2 R U2 R' U2 R' F R F R2 F2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 AS 6",
+   "gruppo": "AS",
+   "algoritmi": [
+    {
+     "alg": "y2 R2 F2 R F R F' R U R'",
+     "voti": 2
+    },
+    {
+     "alg": "R2 F2 R U L U' R U L'",
+     "voti": 1
+    },
+    {
+     "alg": "y R U2 R' U' R U' R F2 R U R' F2 R F' R' F2 R2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 H 1",
+   "gruppo": "H",
+   "algoritmi": [
+    {
+     "alg": "R2 F U2 F2 R2 F' R2",
+     "voti": 3
+    },
+    {
+     "alg": "R U' R' F R' F' R2 U' R' F R' F' R' F2 R2",
+     "voti": 1
+    },
+    {
+     "alg": "U F R U R' U' R U R' U' R U R' U' F' R2 F2 R2 U'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 H 2",
+   "gruppo": "H",
+   "algoritmi": [
+    {
+     "alg": "y R2 B2 U2 R' U2 R2",
+     "voti": 2
+    },
+    {
+     "alg": "y R2 U2 R U2 B2 R2",
+     "voti": 1
+    },
+    {
+     "alg": "y R2 U2 R U2 F2 R2",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 H 3",
+   "gruppo": "H",
+   "algoritmi": [
+    {
+     "alg": "R' U' R U2 R2 F' R U' F R",
+     "voti": 2
+    },
+    {
+     "alg": "y R' U' F R U' R U R' U2 R' F",
+     "voti": 2
+    },
+    {
+     "alg": "y2 R U R' U R U R' F R' F' R' F2 R2",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 H 4",
+   "gruppo": "H",
+   "algoritmi": [
+    {
+     "alg": "y' R U2 B2 R' U R U' B R'",
+     "voti": 3
+    },
+    {
+     "alg": "y2 F R2 U' R2 U' R2 U R2 F R2 F2",
+     "voti": 1
+    },
+    {
+     "alg": "U2 F R2 U' R2 U' R2 U R2 F B2 R2 F2 R2 U2",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 L 1",
+   "gruppo": "L",
+   "algoritmi": [
+    {
+     "alg": "U L2 B2 L U' L' U L F' L F",
+     "voti": 1
+    },
+    {
+     "alg": "y R2 B2 R2 F R' F' R U R U' R'",
+     "voti": 0
+    },
+    {
+     "alg": "y R' U' R' F' R U' R U' R' F R",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 L 2",
+   "gruppo": "L",
+   "algoritmi": [
+    {
+     "alg": "y2 F2 R2 F R U R' U' R' F R",
+     "voti": 1
+    },
+    {
+     "alg": "y2 R2 B2 R' U R U' R' F R' F'",
+     "voti": 1
+    },
+    {
+     "alg": "U2 F' R U R' U' R' F R U R' F R' F2 R U' R",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 L 3",
+   "gruppo": "L",
+   "algoritmi": [
+    {
+     "alg": "y2 R2 U' R U2 R' U2 R U' F2 R2",
+     "voti": 1
+    },
+    {
+     "alg": "y R' U' F2 R U2 R' U2 F R",
+     "voti": 1
+    },
+    {
+     "alg": "y2 R2 F2 R U R' U2 R U' R' U R U' R2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 L 4",
+   "gruppo": "L",
+   "algoritmi": [
+    {
+     "alg": "y' R' U L' U2 R' F R U' R' U' F' x2",
+     "voti": 1
+    },
+    {
+     "alg": "y R U2 R2 F R F' R U2 R B2 R2",
+     "voti": 1
+    },
+    {
+     "alg": "y' R' U' R U R' F' R U R' U' R' F' R2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 L 5",
+   "gruppo": "L",
+   "algoritmi": [
+    {
+     "alg": "y F R' F' R U R U' R B2 R2",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 L 6",
+   "gruppo": "L",
+   "algoritmi": [
+    {
+     "alg": "y2 F' R U R' U' R' F R' F2 R2",
+     "voti": 0
+    },
+    {
+     "alg": "R U R U' R' F R' F R2 B2",
+     "voti": 0
+    },
+    {
+     "alg": "y F R U' R' U' R U R' F R2 B2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 Pi 1",
+   "gruppo": "Pi",
+   "algoritmi": [
+    {
+     "alg": "F U' R U2 R U' R' U R' F'",
+     "voti": 4
+    },
+    {
+     "alg": "y' R' U' R' F R F' R U' R' U2 R' F2 R2",
+     "voti": 4
+    },
+    {
+     "alg": "y' F2 U' F2 R U2 R F2 U' R2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 Pi 2",
+   "gruppo": "Pi",
+   "algoritmi": [
+    {
+     "alg": "R U2 R2 U R' F2 R2 F'",
+     "voti": 1
+    },
+    {
+     "alg": "R U' R2 U R2 U R2 U' R' F2 R2",
+     "voti": 1
+    },
+    {
+     "alg": "R' U2 R2 U' R' F2 R2 F'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 Pi 3",
+   "gruppo": "Pi",
+   "algoritmi": [
+    {
+     "alg": "U F R2 U' R2 U R2 U R2 F R2 F2 U2",
+     "voti": 2
+    },
+    {
+     "alg": "y2 R' F' U R' F R2 U2 R' U R",
+     "voti": 0
+    },
+    {
+     "alg": "y' R U' R U' R' U R' F R2 F R2 F2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 Pi 4",
+   "gruppo": "Pi",
+   "algoritmi": [
+    {
+     "alg": "y2 R' F R F' R U' R' U' R U' R F2 R2",
+     "voti": 5
+    },
+    {
+     "alg": "U R U' F U' F' R F2 U2 R' U",
+     "voti": 1
+    },
+    {
+     "alg": "R U' R' F L' U L U R' F R' F2 R2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 Pi 5",
+   "gruppo": "Pi",
+   "algoritmi": [
+    {
+     "alg": "U' R' F' R' F2 R2 U R' U2 R U",
+     "voti": 1
+    },
+    {
+     "alg": "y' R' F' R' F2 R2 U R' U2 R",
+     "voti": 1
+    },
+    {
+     "alg": "U F U R U' R' U R U' R2 F' R U R U' R F2 R2 U'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 Pi 6",
+   "gruppo": "Pi",
+   "algoritmi": [
+    {
+     "alg": "U R' U2 R U' R2 F2 R F R U'",
+     "voti": 1
+    },
+    {
+     "alg": "y R' U2 R U' R2 F2 R F R",
+     "voti": 1
+    },
+    {
+     "alg": "R U2 R' U' R U R' U2 R' F R F' R2 F2 R2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 S 1",
+   "gruppo": "S",
+   "algoritmi": [
+    {
+     "alg": "R2 F2 R U R U' R' F R' F' R2 U R' U' R",
+     "voti": 2
+    },
+    {
+     "alg": "y' R' F R2 F' U' R' U' R2 U R B2 R2",
+     "voti": 0
+    },
+    {
+     "alg": "y' R' F R2 F' U' R' U' R2 U R F2 R2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 S 2",
+   "gruppo": "S",
+   "algoritmi": [
+    {
+     "alg": "R U R' U R U2 R B2 R2",
+     "voti": 2
+    },
+    {
+     "alg": "y' R2 F2 R U2 R U R' U R",
+     "voti": 1
+    },
+    {
+     "alg": "R2 B2 R' U R' U R U2 R'",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 S 3",
+   "gruppo": "S",
+   "algoritmi": [
+    {
+     "alg": "R U' R' F R' F' R' F2 R2",
+     "voti": 2
+    },
+    {
+     "alg": "R U' R' F2 R2 F' L' U' L",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 S 4",
+   "gruppo": "S",
+   "algoritmi": [
+    {
+     "alg": "F R' F' R U2 R U2 R B2 R2",
+     "voti": 1
+    },
+    {
+     "alg": "y F R2 F' R2 F' R U' R",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 S 5",
+   "gruppo": "S",
+   "algoritmi": [
+    {
+     "alg": "R' U R' F R2 U' F R' F'",
+     "voti": 2
+    },
+    {
+     "alg": "y2 R' F R' F2 R U R U R' U R",
+     "voti": 2
+    },
+    {
+     "alg": "R' U R' F R2 D' R U' R'",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 S 6",
+   "gruppo": "S",
+   "algoritmi": [
+    {
+     "alg": "R2 B2 R' U' R' F R' F' R",
+     "voti": 1
+    },
+    {
+     "alg": "R2 B2 R' U' L' U R' U' L",
+     "voti": 0
+    },
+    {
+     "alg": "y2 R U' R U' R' U R' U' F R' F' R2 B2 R2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 T 1",
+   "gruppo": "T",
+   "algoritmi": [
+    {
+     "alg": "U R' F' R U R U' R' F' R2 B2 U",
+     "voti": 1
+    },
+    {
+     "alg": "R U R' U' F' U' F' L2 B2",
+     "voti": 0
+    },
+    {
+     "alg": "y R' F' R U R U' R' F' R2 F2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 T 2",
+   "gruppo": "T",
+   "algoritmi": [
+    {
+     "alg": "y' F U' R2 U' R' U R2 F'",
+     "voti": 1
+    },
+    {
+     "alg": "y F R' U2 R' U' R U2 F'",
+     "voti": 0
+    },
+    {
+     "alg": "y' R U R' U' R' F R F' R2 F2 R2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 T 3",
+   "gruppo": "T",
+   "algoritmi": [
+    {
+     "alg": "R' U R U2 R2 F' R U' R",
+     "voti": 2
+    },
+    {
+     "alg": "y R' U R' F U' R U R2",
+     "voti": 0
+    },
+    {
+     "alg": "R U2 R' U' R U' R2 U2 R U R' U R' F2 R2 U'",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 T 4",
+   "gruppo": "T",
+   "algoritmi": [
+    {
+     "alg": "R2 F2 R U' F R' F' R U R",
+     "voti": 1
+    },
+    {
+     "alg": "U R U2 R2 F R F' R U' R' U R U2 R F2 R2 U",
+     "voti": 1
+    },
+    {
+     "alg": "y2 R2 B2 R2 F R U R' U' F'",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 T 5",
+   "gruppo": "T",
+   "algoritmi": [
+    {
+     "alg": "y' R' U2 R U' R' F R' F R F' R",
+     "voti": 1
+    },
+    {
+     "alg": "R' U R U2 R2 F R F' R' F2 R2",
+     "voti": 1
+    },
+    {
+     "alg": "y R' F2 R U' R' U R' F R U' R",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 T 6",
+   "gruppo": "T",
+   "algoritmi": [
+    {
+     "alg": "y R' U2 R' F2 R F2 R",
+     "voti": 1
+    },
+    {
+     "alg": "U R' U2 R' F2 R F2 R U",
+     "voti": 1
+    },
+    {
+     "alg": "y z' U' R2 U' R2 U R2 U R2 z",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 U 1",
+   "gruppo": "U",
+   "algoritmi": [
+    {
+     "alg": "R2 U2 R U R' U F' R U' R",
+     "voti": 2
+    },
+    {
+     "alg": "y' F U' R U2 R U' R' U2 R' U' F'",
+     "voti": 1
+    },
+    {
+     "alg": "y' R' U R' F U' R U' R U2 R2",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 U 2",
+   "gruppo": "U",
+   "algoritmi": [
+    {
+     "alg": "y' F R U R' U' F R2 B2",
+     "voti": 1
+    },
+    {
+     "alg": "U' F R U R' U' F R2 B2 U'",
+     "voti": 1
+    },
+    {
+     "alg": "y F U R U' R' F R2 F2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 U 3",
+   "gruppo": "U",
+   "algoritmi": [
+    {
+     "alg": "R' F' U' R U2 R' U F R",
+     "voti": 2
+    },
+    {
+     "alg": "y2 R' U' R U R' F2 R U' R' U R",
+     "voti": 1
+    },
+    {
+     "alg": "R U R' U' R B2 R' U R U' R'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 U 4",
+   "gruppo": "U",
+   "algoritmi": [
+    {
+     "alg": "R' F' U' F U2 L' U2 R U' L",
+     "voti": 2
+    },
+    {
+     "alg": "y' R2 F2 R U R U2 R2 F R F' R",
+     "voti": 1
+    },
+    {
+     "alg": "y' z' U2 R' U' R2 U' R' U' R U' R B2 R2",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "EG2 U 5",
+   "gruppo": "U",
+   "algoritmi": [
+    {
+     "alg": "y2 R2 B2 R' U R' U' R' F R F'",
+     "voti": 1
+    },
+    {
+     "alg": "U2 R2 B2 R' U R' U' R' F R F' U2",
+     "voti": 1
+    },
+    {
+     "alg": "R' U R' F R F' R U2 R' U R' F2 R2",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "EG2 U 6",
+   "gruppo": "U",
+   "algoritmi": [
+    {
+     "alg": "y2 R2 F2 R F' R U L F' L' F",
+     "voti": 1
+    },
+    {
+     "alg": "y2 R2 B2 R2 F R F' R U R' U' R'",
+     "voti": 1
+    },
+    {
+     "alg": "R U' R2 F R F' R U R' U' R U R F2 R2",
+     "voti": 1
+    }
+   ]
+  }
+ ]
+}

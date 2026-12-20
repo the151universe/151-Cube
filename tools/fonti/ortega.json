@@ -1,0 +1,150 @@
+{
+ "fonte": "speedsolving.com wiki: https://www.speedsolving.com/wiki/index.php?title=OLL_(2x2x2) and https://www.speedsolving.com/wiki/index.php?title=PBL",
+ "oll": [
+  {
+   "n": 1,
+   "nome": "Antisune",
+   "alg": "L' U' L U' L' U2 L",
+   "altri": [
+    "R U2 R' U' R U' R'"
+   ]
+  },
+  {
+   "n": 2,
+   "nome": "Sune",
+   "alg": "R U R' U R U2 R'",
+   "altri": [
+    "R' D R2 F2 D R'"
+   ]
+  },
+  {
+   "n": 3,
+   "nome": "T",
+   "alg": "R U R' U' R' F R F'",
+   "altri": [
+    "F R U R' U' F'"
+   ]
+  },
+  {
+   "n": 4,
+   "nome": "U",
+   "alg": "F R U R' U' F'",
+   "altri": [
+    "F U R U' R' F'"
+   ]
+  },
+  {
+   "n": 5,
+   "nome": "Pi",
+   "alg": "F R U R' U' R U R' U' F'",
+   "altri": [
+    "R U2 R2 U' R2 U' R2 U2 R"
+   ]
+  },
+  {
+   "n": 6,
+   "nome": "L",
+   "alg": "F R' F' R U R U' R'",
+   "altri": [
+    "F R U' R' U' R U R' F'"
+   ]
+  },
+  {
+   "n": 7,
+   "nome": "H",
+   "alg": "R2 U2 R U2 R2",
+   "altri": [
+    "F R U R' U' R U R' U' R U R' U' F'"
+   ]
+  }
+ ],
+ "pbl": [
+  {
+   "n": 1,
+   "nome": "Bar / Bar",
+   "sopra": "adj",
+   "sotto": "adj",
+   "alg": "R2 U' B2 U2 R2 U' R2",
+   "altri": [
+    "R2 U' R2 U2 F2 U' R2"
+   ]
+  },
+  {
+   "n": 2,
+   "nome": "None / None",
+   "sopra": "diag",
+   "sotto": "diag",
+   "alg": "R2 F2 R2",
+   "altri": [
+    "R2 B2 R2"
+   ]
+  },
+  {
+   "n": 3,
+   "nome": "Bar / None",
+   "sopra": "adj",
+   "sotto": "diag",
+   "alg": "R U' R F2 R' U R'",
+   "altri": [
+    "R' F R' F2 R U' R"
+   ]
+  },
+  {
+   "n": 4,
+   "nome": "None / Complete",
+   "sopra": "diag",
+   "sotto": "solved",
+   "alg": "F R U' R' U' R U R' F' R U R' U' R' F R F'",
+   "altri": [
+    "R U' R' U' F2 U' R U R' U F2"
+   ]
+  },
+  {
+   "n": 5,
+   "nome": "Bar / Complete",
+   "sopra": "adj",
+   "sotto": "solved",
+   "alg": "R U2 R' U' R U2 L' U R' U' L",
+   "altri": [
+    "R U R' U' R' F R2 U' R' U' R U R' F'"
+   ]
+  }
+ ],
+ "pbl_eg": {
+  "fonte": "https://www.speedsolving.com/wiki/index.php?title=PBL (la rotazione iniziale y tolta: il cubo si mostra già girato)",
+  "eg1": [
+   {
+    "nome": "Bar / Bar",
+    "sopra": "adj",
+    "alg": "R2 U' B2 U2 R2 U' R2"
+   },
+   {
+    "nome": "None / Bar",
+    "sopra": "diag",
+    "alg": "R2 U R2 U' R2 U R2 U' R2"
+   },
+   {
+    "nome": "Complete / Bar",
+    "sopra": "solved",
+    "alg": "R2 U' R' U R' F2 R F' R' F2"
+   }
+  ],
+  "eg2": [
+   {
+    "nome": "Bar / None",
+    "sopra": "adj",
+    "alg": "R U' R F2 R' U R'"
+   },
+   {
+    "nome": "None / None",
+    "sopra": "diag",
+    "alg": "R2 F2 R2"
+   },
+   {
+    "nome": "Complete / None",
+    "sopra": "solved",
+    "alg": "F R2 U2 R' U R U2 R2 F R F' R' F'"
+   }
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/icon/fai-icona.py: un cubo 2x2 coi colori standard. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M33.89,41.50L42.31,36.64L50.73,41.50L42.31,46.36zM45.58,48.25L54.00,43.39L62.42,48.25L54.00,53.11zM45.58,34.75L54.00,29.89L62.42,34.75L54.00,39.61zM57.27,41.50L65.69,36.64L74.11,41.50L65.69,46.36z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M32.25,44.34L40.67,49.20L40.67,58.91L32.25,54.05zM32.25,57.84L40.67,62.70L40.67,72.42L32.25,67.56zM43.95,51.09L52.36,55.95L52.36,65.67L43.95,60.80zM43.95,64.59L52.36,69.45L52.36,79.17L43.95,74.31z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M55.64,55.95L64.05,51.09L64.05,60.80L55.64,65.67zM55.64,69.45L64.05,64.59L64.05,74.31L55.64,79.17zM67.33,49.20L75.75,44.34L75.75,54.05L67.33,58.91zM67.33,62.70L75.75,57.84L75.75,67.56L67.33,72.42z"/>
+</vector>
