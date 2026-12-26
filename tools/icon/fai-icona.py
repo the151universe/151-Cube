@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""L'icona: un cubo 2x2 in prospettiva isometrica coi colori standard (sopra bianco, sinistra verde,
-destra rosso). Scrive i due vettoriali Android (a colori e monocromo).
+"""L'icona: un cubo 2x2 in prospettiva isometrica coi colori dello schema candy (sopra giallo, sinistra arancio,
+destra verde acqua). Scrive i due vettoriali Android (a colori e monocromo).
 I colori si leggono da style.css (la loro unica casa). Uso: python3 tools/icon/fai-icona.py [cartella di uscita]"""
 import math, os, re, sys
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -11,7 +11,7 @@ c, r = (54.0, 55.0), 27.0
 dx, dy = r * math.cos(math.radians(30)), r * 0.5
 P = {'T': (c[0], c[1] - r), 'UR': (c[0] + dx, c[1] - dy), 'LR': (c[0] + dx, c[1] + dy), 'B': (c[0], c[1] + r),
      'LL': (c[0] - dx, c[1] + dy), 'UL': (c[0] - dx, c[1] - dy), 'C': c}
-FACES = [(('UL', 'T', 'UR', 'C'), var('c-white')), (('UL', 'C', 'B', 'LL'), var('c-green')), (('C', 'UR', 'LR', 'B'), var('c-red'))]
+FACES = [(('UL', 'T', 'UR', 'C'), var('c-yellow')), (('UL', 'C', 'B', 'LL'), var('c-orange')), (('C', 'UR', 'LR', 'B'), var('c-teal'))]
 
 def lerp(a, b, t): return (a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t)
 def quad(o, u, v, s0, s1, t0, t1):
@@ -32,7 +32,7 @@ def paths(mono):
     return '\n'.join(out)
 
 for name, mono in (('ic_launcher_foreground', False), ('ic_launcher_monochrome', True)):
-    xml = ('<?xml version="1.0" encoding="utf-8"?>\n<!-- Generato da tools/icon/fai-icona.py: un cubo 2x2 coi colori standard. -->\n'
+    xml = ('<?xml version="1.0" encoding="utf-8"?>\n<!-- Generato da tools/icon/fai-icona.py: un cubo 2x2 coi colori dello schema candy. -->\n'
            '<vector xmlns:android="http://schemas.android.com/apk/res/android"\n'
            '    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">\n'
            + paths(mono) + '\n</vector>\n')

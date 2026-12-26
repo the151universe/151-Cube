@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Generato da tools/icon/fai-icona.py: un cubo 2x2 coi colori standard. -->
+<!-- Generato da tools/icon/fai-icona.py: un cubo 2x2 coi colori dello schema candy. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
     <path android:fillColor="#FFFFFF" android:pathData="M33.89,41.50L42.31,36.64L50.73,41.50L42.31,46.36zM45.58,48.25L54.00,43.39L62.42,48.25L54.00,53.11zM45.58,34.75L54.00,29.89L62.42,34.75L54.00,39.61zM57.27,41.50L65.69,36.64L74.11,41.50L65.69,46.36z"/>

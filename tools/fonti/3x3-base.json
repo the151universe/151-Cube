@@ -1,0 +1,13 @@
+{
+ "fonte": "The classic layer by layer method and the cross in 2 steps (speedsolving.com wiki: https://www.speedsolving.com/wiki/index.php?title=Layer_by_layer and https://www.speedsolving.com/wiki/index.php?title=2-look_OLL); every list is proven by the app's own cube",
+ "casi": [
+  { "id": "corner-right", "gruppo": "corner", "classe": "R", "nome": "Corner: {D} looks right", "alg": "R U R'" },
+  { "id": "corner-front", "gruppo": "corner", "classe": "F", "nome": "Corner: {D} looks at you", "alg": "F' U' F" },
+  { "id": "corner-up", "gruppo": "corner", "classe": "U", "nome": "Corner: {D} looks up", "alg": "R U2 R' U' R U R'" },
+  { "id": "edge-right", "gruppo": "edge", "classe": "R", "nome": "Edge: goes right", "alg": "U R U' R' U' F' U F" },
+  { "id": "edge-left", "gruppo": "edge", "classe": "L", "nome": "Edge: goes left", "alg": "U' L' U L U F U' F'" },
+  { "id": "cross-line", "gruppo": "cross", "classe": "line", "nome": "Line", "alg": "F R U R' U' F'" },
+  { "id": "cross-l", "gruppo": "cross", "classe": "L", "nome": "Small L", "alg": "f R U R' U' f'" },
+  { "id": "cross-dot", "gruppo": "cross", "classe": "dot", "nome": "Dot", "alg": "F R U R' U' F' f R U R' U' f'" }
+ ]
+}

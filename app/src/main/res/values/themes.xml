@@ -2,7 +2,7 @@
 <resources>
     <!-- Colori uguali a style.css (bg, panel, accent): tests/run.mjs li confronta. -->
     <color name="cube_bg">#060414</color>
-    <color name="cube_icon_bg">#120D2A</color>
+    <color name="cube_icon_bg">#0D0922</color>
     <color name="cube_accent">#A78BFA</color>
     <!-- Il tema comune; values-v31 aggiunge solo lo splash. -->
     <style name="Base.Theme.Cube" parent="@android:style/Theme.Material.NoActionBar">

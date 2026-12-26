@@ -7,6 +7,7 @@ import android.os.Build
 import android.os.Bundle
 import android.view.View
 import android.view.WindowInsets
+import android.view.WindowManager
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebView
@@ -34,6 +35,8 @@ class MainActivity : Activity() {
         web.setBackgroundColor(bg)
         root.addView(web, FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT))
         setContentView(root)
+        // si guarda lo schermo col cubo in due mani (un caso, una risoluzione cronometrata): finché l'app è davanti lo schermo resta acceso
+        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
 
         // Android 11+: disegniamo sotto le barre e lasciamo lo spazio giusto (barre, notch).
         if (Build.VERSION.SDK_INT >= 30) {

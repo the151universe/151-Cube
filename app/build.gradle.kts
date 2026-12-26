@@ -5,7 +5,9 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
-// Optional signing key, kept out of git (see README). Without it, debug uses the Android debug key and release is unsigned.
+// Chiave di firma dedicata, facoltativa (fuori da git, mai rigenerata): con la chiave ogni APK nuovo si installa
+// SOPRA il precedente e i progressi restano; persa la chiave = disinstallare = progressi persi.
+// Senza `.signing/keystore.properties` il debug usa la chiave di debug di Android e il release esce non firmato.
 val signingFile = rootProject.file(".signing/keystore.properties")
 val signingProps: Properties? = if (signingFile.exists()) Properties().apply { signingFile.inputStream().use { load(it) } } else null
 
@@ -17,8 +19,8 @@ android {
         applicationId = "com.the151universe.cube"
         minSdk = 26
         targetSdk = 36
-        versionCode = 2
-        versionName = "0.1.1"
+        versionCode = 8
+        versionName = "0.4.0"
     }
 
     signingConfigs {

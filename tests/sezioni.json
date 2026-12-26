@@ -1,0 +1,66 @@
+{
+  "_nota": "#fj9h (24/12): la mappa a mano, UNA fonte. Sezione → i suoi file (modelli: * = un pezzo di nome, ** = qualunque cartella) → le sezioni di tests/run.mjs che li leggono (`node tests/run.mjs --elenco`). La usa la strada comune delle app: `node ~/Scripts/prove/prove.js --lancia` (sceglie dai file toccati; nel dubbio TUTTE; la notte rifà tutto).",
+  "comandi": {
+    "tutte": "node tests/run.mjs",
+    "solo": "node tests/run.mjs --solo {ids}",
+    "elenco": "node tests/run.mjs --elenco"
+  },
+  "squadra": "151-cube",
+  "collega": ["node_modules"],
+  "cuore": [
+    { "file": "tests/run.mjs", "perche": "il runner: ogni prova è scritta qui" },
+    { "file": "tests/sezioni.json", "perche": "questa mappa: decide la scelta stessa" },
+    { "file": ".gitignore", "perche": "decide quali file nuovi esistono per git (e quindi per la scelta)" },
+    { "file": "package.json", "perche": "da qui il runner prende Playwright: cambia il browser di ogni prova dell'app" },
+    { "file": "eslint.config.mjs", "perche": "le regole del linter: decidono cosa è un errore in ogni file" }
+  ],
+  "carta": ["**/*.md", "LICENSE", "docs/**"],
+  "sempre": [],
+  "sezioni": [
+    {
+      "nome": "modello",
+      "cosa": "Il modello del cubo (mosse, stati, mescolate): lo usano i casi, le figure, il cubo 3D e le prove.",
+      "file": ["app/src/main/assets/web/cube.js"],
+      "prove": ["modello", "casi", "case", "app"]
+    },
+    {
+      "nome": "casi",
+      "cosa": "I casi (generati) e i metodi (scritti a mano): cosa si impara e in che ordine.",
+      "file": ["app/src/main/assets/web/cases.js", "app/src/main/assets/web/methods.js"],
+      "prove": ["casi", "case", "app"]
+    },
+    {
+      "nome": "generatore",
+      "cosa": "Da dove nascono i casi: le fonti, il generatore di cases.js e la prova di ogni algoritmo.",
+      "file": ["tools/fai-casi.js", "tools/verifica.js", "tools/fonti/**"],
+      "prove": ["casi", "case"]
+    },
+    {
+      "nome": "schermate",
+      "cosa": "Ciò che si vede: le schermate, il cubo 3D, le figure, lo stile, la pagina.",
+      "file": ["app/src/main/assets/web/app.js", "app/src/main/assets/web/cube3d.js", "app/src/main/assets/web/draw.js",
+        "app/src/main/assets/web/index.html", "app/src/main/assets/web/style.css"],
+      "prove": ["case", "app"]
+    },
+    {
+      "nome": "vestito-android",
+      "cosa": "I colori e l'icona dal lato Android: devono dire lo stesso di style.css.",
+      "file": ["app/src/main/res/values/themes.xml", "app/src/main/res/values-v31/themes.xml",
+        "app/src/main/java/com/the151universe/cube/MainActivity.kt", "app/src/main/res/drawable/ic_launcher_*.xml", "tools/icon/**"],
+      "prove": ["case"]
+    },
+    {
+      "nome": "telefono",
+      "cosa": "Le funzioni della lista provate dentro l'app vera su un telefono collegato: si lancia a mano o di notte (node tests/telefono.mjs <seriale>), il runner non la legge.",
+      "file": ["tests/telefono.mjs", "tools/niente-di-suo.sh"],
+      "prove": []
+    },
+    {
+      "nome": "build",
+      "cosa": "Ciò che nessuna prova del runner legge: lo prova la build (Gradle, manifest, risorse) o si usa a mano (prendi-algoritmi.py).",
+      "file": ["build.gradle.kts", "settings.gradle.kts", "gradle.properties", "gradlew", "gradle/**", "app/build.gradle.kts",
+        "app/proguard-rules.pro", "app/src/main/AndroidManifest.xml", "app/src/main/res/**", "tools/prendi-algoritmi.py"],
+      "prove": []
+    }
+  ]
+}

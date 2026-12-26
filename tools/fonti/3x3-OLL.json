@@ -1,0 +1,1317 @@
+{
+ "url": "https://www.speedcubedb.com/a/3x3/OLL",
+ "preso": "2026-12-24",
+ "casi": [
+  {
+   "caso": "OLL 1",
+   "gruppo": "Dot Case",
+   "setup": "F R' F' R U2' F R' F' R2' U2' R'",
+   "algoritmi": [
+    {
+     "alg": "R U2 R2 F R F' U2 R' F R F'",
+     "voti": 153
+    },
+    {
+     "alg": "y R U' R2 D' r U' r' D R2 U R'",
+     "voti": 34
+    },
+    {
+     "alg": "f R U R' U' R f' U' r' U' R U M'",
+     "voti": 12
+    },
+    {
+     "alg": "L' U2 L2 F' L' F U2 L F' L' F",
+     "voti": 6
+    }
+   ]
+  },
+  {
+   "caso": "OLL 2",
+   "gruppo": "Dot Case",
+   "setup": "f U R U' R' f' F U R U' R' F'",
+   "algoritmi": [
+    {
+     "alg": "y' R U' R2 D' r U r' D R2 U R'",
+     "voti": 90
+    },
+    {
+     "alg": "F R U R' U' S R U R' U' f'",
+     "voti": 74
+    },
+    {
+     "alg": "y r U r' U2 R U2 R' U2 r U' r'",
+     "voti": 39
+    },
+    {
+     "alg": "F R U R' U' F' f R U R' U' f'",
+     "voti": 38
+    }
+   ]
+  },
+  {
+   "caso": "OLL 3",
+   "gruppo": "Dot Case",
+   "setup": "F U R U' R' F' U f U R U' R' f' y",
+   "algoritmi": [
+    {
+     "alg": "y' f R U R' U' f' U' F R U R' U' F'",
+     "voti": 43
+    },
+    {
+     "alg": "y R' F2 R2 U2 R' F R U2 R2 F2 R",
+     "voti": 37
+    },
+    {
+     "alg": "r' R2 U R' U r U2 r' U M'",
+     "voti": 30
+    },
+    {
+     "alg": "M R U R' U r U2 r' U M'",
+     "voti": 19
+    }
+   ]
+  },
+  {
+   "caso": "OLL 4",
+   "gruppo": "Dot Case",
+   "setup": "F U R U' R' F' U' f U R U' R' f' y",
+   "algoritmi": [
+    {
+     "alg": "y' R' F2 R2 U2 R' F' R U2 R2 F2 R",
+     "voti": 43
+    },
+    {
+     "alg": "y' f R U R' U' f' U F R U R' U' F'",
+     "voti": 28
+    },
+    {
+     "alg": "R' F R F' U' S R' U' R U R S'",
+     "voti": 17
+    },
+    {
+     "alg": "y F U R U' R' F' U' F R U R' U' F'",
+     "voti": 15
+    }
+   ]
+  },
+  {
+   "caso": "OLL 5",
+   "gruppo": "Square Shapes",
+   "setup": "r' U' R U' R' U2' r",
+   "algoritmi": [
+    {
+     "alg": "r' U2 R U R' U r",
+     "voti": 82
+    },
+    {
+     "alg": "y2 l' U2 L U L' U l",
+     "voti": 35
+    },
+    {
+     "alg": "y2 R' F2 r U r' F R",
+     "voti": 23
+    },
+    {
+     "alg": "y2 R' F2 L F L' F R",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "OLL 6",
+   "gruppo": "Square Shapes",
+   "setup": "r U R' U R U2' r'",
+   "algoritmi": [
+    {
+     "alg": "r U2 R' U' R U' r'",
+     "voti": 87
+    },
+    {
+     "alg": "F U' R2 D R' U' R D' R2 U F'",
+     "voti": 3
+    },
+    {
+     "alg": "y2 l U2 L' U' L U' l'",
+     "voti": 3
+    },
+    {
+     "alg": "L F2 l' U' l F' L'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "OLL 7",
+   "gruppo": "Lightning Shapes",
+   "setup": "r U2' R' U' R U' r'",
+   "algoritmi": [
+    {
+     "alg": "r U R' U R U2 r'",
+     "voti": 78
+    },
+    {
+     "alg": "S' R U R' U R U2 R' U S",
+     "voti": 8
+    },
+    {
+     "alg": "L' U2 L U2 L F' L' F",
+     "voti": 6
+    },
+    {
+     "alg": "y2 f R U R' U' f' y2 F R' F' r U R U' r'",
+     "voti": 5
+    }
+   ]
+  },
+  {
+   "caso": "OLL 8",
+   "gruppo": "Lightning Shapes",
+   "setup": "r' U2' R U R' U r y2'",
+   "algoritmi": [
+    {
+     "alg": "y2 r' U' R U' R' U2 r",
+     "voti": 54
+    },
+    {
+     "alg": "l' U' L U' L' U2 l",
+     "voti": 47
+    },
+    {
+     "alg": "R U2 R' U2 R' F R F'",
+     "voti": 28
+    },
+    {
+     "alg": "R' F' r U' r' F2 R",
+     "voti": 22
+    }
+   ]
+  },
+  {
+   "caso": "OLL 9",
+   "gruppo": "Fish Shapes",
+   "setup": "F U R U' R2' F' R U R U' R' y'",
+   "algoritmi": [
+    {
+     "alg": "y R U R' U' R' F R2 U R' U' F'",
+     "voti": 90
+    },
+    {
+     "alg": "R U2 R' U' S' R U' R' S",
+     "voti": 25
+    },
+    {
+     "alg": "y' L' U' L U' L F' L' F L' U2 L",
+     "voti": 8
+    },
+    {
+     "alg": "y2 F' U' F r U' r' U r U r'",
+     "voti": 7
+    }
+   ]
+  },
+  {
+   "caso": "OLL 10",
+   "gruppo": "Fish Shapes",
+   "setup": "R U2' R' F R' F' R U' R U' R'",
+   "algoritmi": [
+    {
+     "alg": "R U R' U R' F R F' R U2 R'",
+     "voti": 59
+    },
+    {
+     "alg": "y F U F' R' F R U' R' F' R",
+     "voti": 17
+    },
+    {
+     "alg": "y2 L' U' L U L F' L2 U' L U F",
+     "voti": 10
+    },
+    {
+     "alg": "y M' R' U2 R U R' U R U M",
+     "voti": 9
+    }
+   ]
+  },
+  {
+   "caso": "OLL 11",
+   "gruppo": "Lightning Shapes",
+   "setup": "M U' R U2' R' U' R U' R2' r",
+   "algoritmi": [
+    {
+     "alg": "r' R2 U R' U R U2 R' U M'",
+     "voti": 46
+    },
+    {
+     "alg": "y2 r U R' U R' F R F' R U2 r'",
+     "voti": 38
+    },
+    {
+     "alg": "M R U R' U R U2 R' U M'",
+     "voti": 30
+    },
+    {
+     "alg": "S R U R' U R U2 R' U2 S'",
+     "voti": 29
+    }
+   ]
+  },
+  {
+   "caso": "OLL 12",
+   "gruppo": "Lightning Shapes",
+   "setup": "F U R U' R' F' U' F U R U' R' F'",
+   "algoritmi": [
+    {
+     "alg": "y' M' R' U' R U' R' U2 R U' M",
+     "voti": 37
+    },
+    {
+     "alg": "F R U R' U' F' U F R U R' U' F'",
+     "voti": 30
+    },
+    {
+     "alg": "y' S R' U' R U' R' U2 R U2 S'",
+     "voti": 18
+    },
+    {
+     "alg": "y M L' U' L U' L' U2 L U' M'",
+     "voti": 11
+    }
+   ]
+  },
+  {
+   "caso": "OLL 13",
+   "gruppo": "Knight Move Shapes",
+   "setup": "F' U' F r U' r' U r U r'",
+   "algoritmi": [
+    {
+     "alg": "F U R U2 R' U' R U R' F'",
+     "voti": 48
+    },
+    {
+     "alg": "F U R U' R2 F' R U R U' R'",
+     "voti": 45
+    },
+    {
+     "alg": "r U' r' U' r U r' F' U F",
+     "voti": 28
+    },
+    {
+     "alg": "y2 f R U R2 U' R' U R U' f'",
+     "voti": 7
+    }
+   ]
+  },
+  {
+   "caso": "OLL 14",
+   "gruppo": "Knight Move Shapes",
+   "setup": "F U F' R' F R U' R' F' R",
+   "algoritmi": [
+    {
+     "alg": "R' F R U R' F' R F U' F'",
+     "voti": 57
+    },
+    {
+     "alg": "r U R' U' r' F R2 U R' U' F'",
+     "voti": 31
+    },
+    {
+     "alg": "l' U l U l' U' l F U' F'",
+     "voti": 9
+    },
+    {
+     "alg": "S R U R' U' R' F R2 U R' U' f'",
+     "voti": 8
+    }
+   ]
+  },
+  {
+   "caso": "OLL 15",
+   "gruppo": "Knight Move Shapes",
+   "setup": "r' U' r U' R' U R r' U r",
+   "algoritmi": [
+    {
+     "alg": "r' U' r R' U' R U r' U r",
+     "voti": 41
+    },
+    {
+     "alg": "y2 l' U' l L' U' L U l' U l",
+     "voti": 35
+    },
+    {
+     "alg": "r' U' M' U' R U r' U r",
+     "voti": 14
+    },
+    {
+     "alg": "y2 R' F' R L' U' L U R' F R",
+     "voti": 13
+    }
+   ]
+  },
+  {
+   "caso": "OLL 16",
+   "gruppo": "Knight Move Shapes",
+   "setup": "r U r' U R U' R' r U' r'",
+   "algoritmi": [
+    {
+     "alg": "r U r' R U R' U' r U' r'",
+     "voti": 77
+    },
+    {
+     "alg": "r U M U R' U' r U' r'",
+     "voti": 11
+    },
+    {
+     "alg": "y2 R' F R U R' U' F' R U' R' U2 R",
+     "voti": 7
+    },
+    {
+     "alg": "y2 l U l' L U L' U' l U' l'",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "OLL 17",
+   "gruppo": "Dot Case",
+   "setup": "F R' F' R U2' F R' F' R U' R U' R'",
+   "algoritmi": [
+    {
+     "alg": "R U R' U R' F R F' U2 R' F R F'",
+     "voti": 59
+    },
+    {
+     "alg": "y2 F R' F' R U S' R U' R' S",
+     "voti": 52
+    },
+    {
+     "alg": "y2 F R' F' R2 r' U R U' R' U' M'",
+     "voti": 12
+    },
+    {
+     "alg": "y' F' r U r' U' S r' F r S'",
+     "voti": 8
+    }
+   ]
+  },
+  {
+   "caso": "OLL 18",
+   "gruppo": "Dot Case",
+   "setup": "r' U2' R U R' U r2' U2' R' U' R U' r'",
+   "algoritmi": [
+    {
+     "alg": "y R U2 R2 F R F' U2 M' U R U' r'",
+     "voti": 43
+    },
+    {
+     "alg": "r U R' U R U2 r2 U' R U' R' U2 r",
+     "voti": 23
+    },
+    {
+     "alg": "y F S' R U' R' S R U2 R' U' F'",
+     "voti": 23
+    },
+    {
+     "alg": "R D r' U' r D' R' U' R2 F R F' R",
+     "voti": 10
+    }
+   ]
+  },
+  {
+   "caso": "OLL 19",
+   "gruppo": "Dot Case",
+   "setup": "F R' F' R M U R U' R' U' M'",
+   "algoritmi": [
+    {
+     "alg": "y S' R U R' S U' R' F R F'",
+     "voti": 49
+    },
+    {
+     "alg": "M U R U R' U' M' R' F R F'",
+     "voti": 38
+    },
+    {
+     "alg": "R' U2 F R U R' U' F2 U2 F R",
+     "voti": 15
+    },
+    {
+     "alg": "r' R U R U R' U' r R2 F R F'",
+     "voti": 8
+    }
+   ]
+  },
+  {
+   "caso": "OLL 20",
+   "gruppo": "Dot Case",
+   "setup": "r U R' U' M2' U R U' R' U' M'",
+   "algoritmi": [
+    {
+     "alg": "r U R' U' M2 U R U' R' U' M'",
+     "voti": 58
+    },
+    {
+     "alg": "M' U2 M U2 M' U M U2 M' U2 M",
+     "voti": 42
+    },
+    {
+     "alg": "S' R U R' S U' M' U R U' r'",
+     "voti": 28
+    },
+    {
+     "alg": "S R' U' R U R U R U' R' S'",
+     "voti": 25
+    }
+   ]
+  },
+  {
+   "caso": "OLL 21",
+   "gruppo": "OCLL",
+   "setup": "R U R' U R U' R' U R U2' R' y'",
+   "algoritmi": [
+    {
+     "alg": "R U R' U R U' R' U R U2 R'",
+     "voti": 84
+    },
+    {
+     "alg": "y R U2 R' U' R U R' U' R U' R'",
+     "voti": 50
+    },
+    {
+     "alg": "y F R U R' U' R U R' U' R U R' U' F'",
+     "voti": 40
+    },
+    {
+     "alg": "R' U' R U' R' U R U' R' U2 R",
+     "voti": 13
+    }
+   ]
+  },
+  {
+   "caso": "OLL 22",
+   "gruppo": "OCLL",
+   "setup": "R' U2' R2' U R2' U R2' U2' R'",
+   "algoritmi": [
+    {
+     "alg": "R U2 R2 U' R2 U' R2 U2 R",
+     "voti": 101
+    },
+    {
+     "alg": "f R U R' U' S' R U R' U' F'",
+     "voti": 20
+    },
+    {
+     "alg": "R' U2 R2 U R2 U R2 U2 R'",
+     "voti": 18
+    },
+    {
+     "alg": "f R U R' U' f' F R U R' U' F'",
+     "voti": 6
+    }
+   ]
+  },
+  {
+   "caso": "OLL 23",
+   "gruppo": "OCLL",
+   "setup": "R U2' R D R' U2' R D' R2'",
+   "algoritmi": [
+    {
+     "alg": "R2 D R' U2 R D' R' U2 R'",
+     "voti": 107
+    },
+    {
+     "alg": "y2 R2 D' R U2 R' D R U2 R",
+     "voti": 42
+    },
+    {
+     "alg": "R U R' U R U2 R2 U' R U' R' U2 R",
+     "voti": 13
+    },
+    {
+     "alg": "y R U R' U' R U' R' U2 R U' R' U2 R U R'",
+     "voti": 5
+    }
+   ]
+  },
+  {
+   "caso": "OLL 24",
+   "gruppo": "OCLL",
+   "setup": "F R' F' r U R U' r'",
+   "algoritmi": [
+    {
+     "alg": "r U R' U' r' F R F'",
+     "voti": 118
+    },
+    {
+     "alg": "y2 R' F' r U R U' r' F",
+     "voti": 15
+    },
+    {
+     "alg": "y R U R D R' U' R D' R2",
+     "voti": 14
+    },
+    {
+     "alg": "y' x' R U R' D R U' R' D' x",
+     "voti": 13
+    }
+   ]
+  },
+  {
+   "caso": "OLL 25",
+   "gruppo": "OCLL",
+   "setup": "R' F' r U R U' r' F y'",
+   "algoritmi": [
+    {
+     "alg": "R U2 R D R' U2 R D' R2",
+     "voti": 98
+    },
+    {
+     "alg": "y F' r U R' U' r' F R",
+     "voti": 79
+    },
+    {
+     "alg": "F R' F' r U R U' r'",
+     "voti": 67
+    },
+    {
+     "alg": "x R' U R D' R' U' R D x'",
+     "voti": 13
+    }
+   ]
+  },
+  {
+   "caso": "OLL 26",
+   "gruppo": "OCLL",
+   "setup": "R U R' U R U2' R' y'",
+   "algoritmi": [
+    {
+     "alg": "y R U2 R' U' R U' R'",
+     "voti": 84
+    },
+    {
+     "alg": "R' U' R U' R' U2 R",
+     "voti": 45
+    },
+    {
+     "alg": "y2 L' U' L U' L' U2 L",
+     "voti": 24
+    },
+    {
+     "alg": "y2 L' U R U' L U R'",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "OLL 27",
+   "gruppo": "OCLL",
+   "setup": "R U2' R' U' R U' R'",
+   "algoritmi": [
+    {
+     "alg": "R U R' U R U2 R'",
+     "voti": 113
+    },
+    {
+     "alg": "y' R' U2 R U R' U R",
+     "voti": 15
+    },
+    {
+     "alg": "y L' U2 L U L' U L",
+     "voti": 8
+    },
+    {
+     "alg": "y2 L U L' U L U2 L'",
+     "voti": 7
+    }
+   ]
+  },
+  {
+   "caso": "OLL 28",
+   "gruppo": "All Corners Oriented",
+   "setup": "R U R' U' M' U R U' r'",
+   "algoritmi": [
+    {
+     "alg": "r U R' U' M U R U' R'",
+     "voti": 113
+    },
+    {
+     "alg": "r U R' U' r' R U R U' R'",
+     "voti": 27
+    },
+    {
+     "alg": "R' F R S R' F' R S'",
+     "voti": 26
+    },
+    {
+     "alg": "y2 M' U M U2 M' U M",
+     "voti": 17
+    }
+   ]
+  },
+  {
+   "caso": "OLL 29",
+   "gruppo": "Awkward Shapes",
+   "setup": "M F R' F' R U R U' R' U' M'",
+   "algoritmi": [
+    {
+     "alg": "r2 D' r U r' D r2 U' r' U' r",
+     "voti": 60
+    },
+    {
+     "alg": "y R U R' U' R U' R' F' U' F R U R'",
+     "voti": 42
+    },
+    {
+     "alg": "y S' R U R' U' R' F R F' U S",
+     "voti": 25
+    },
+    {
+     "alg": "M U R U R' U' R' F R F' M'",
+     "voti": 20
+    }
+   ]
+  },
+  {
+   "caso": "OLL 30",
+   "gruppo": "Awkward Shapes",
+   "setup": "F U R U2' R' U R U2' R' U' F' y2'",
+   "algoritmi": [
+    {
+     "alg": "y2 F U R U2 R' U' R U2 R' U' F'",
+     "voti": 49
+    },
+    {
+     "alg": "y' r' D' r U' r' D r2 U' r' U r U r'",
+     "voti": 49
+    },
+    {
+     "alg": "y2 F R' F R2 U' R' U' R U R' F2",
+     "voti": 29
+    },
+    {
+     "alg": "y S' R' U' R f R' U R U' F'",
+     "voti": 15
+    }
+   ]
+  },
+  {
+   "caso": "OLL 31",
+   "gruppo": "P Shapes",
+   "setup": "R' F R U R' U' F' U R",
+   "algoritmi": [
+    {
+     "alg": "R' U' F U R U' R' F' R",
+     "voti": 80
+    },
+    {
+     "alg": "y S R U R' U' f' U' F",
+     "voti": 13
+    },
+    {
+     "alg": "y2 S' L' U' L U L F' L' f",
+     "voti": 13
+    },
+    {
+     "alg": "y' F R' F' R U R U R' U' R U' R'",
+     "voti": 7
+    }
+   ]
+  },
+  {
+   "caso": "OLL 32",
+   "gruppo": "P Shapes",
+   "setup": "f R' F' R U R U' R' S'",
+   "algoritmi": [
+    {
+     "alg": "S R U R' U' R' F R f'",
+     "voti": 76
+    },
+    {
+     "alg": "y2 L U F' U' L' U L F L'",
+     "voti": 22
+    },
+    {
+     "alg": "R U B' U' R' U R B R'",
+     "voti": 14
+    },
+    {
+     "alg": "y' R' F R F' U' r U' r' U r U r'",
+     "voti": 6
+    }
+   ]
+  },
+  {
+   "caso": "OLL 33",
+   "gruppo": "T Shapes",
+   "setup": "F R' F' R U R U' R'",
+   "algoritmi": [
+    {
+     "alg": "R U R' U' R' F R F'",
+     "voti": 118
+    },
+    {
+     "alg": "y2 L' U' L U L F' L' F",
+     "voti": 5
+    },
+    {
+     "alg": "y2 r' F' r U r U' r' F",
+     "voti": 4
+    },
+    {
+     "alg": "R U R' F' U' F R U' R'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "OLL 34",
+   "gruppo": "C Shapes",
+   "setup": "F U R' U' R' F' R U R2' U' R' y2'",
+   "algoritmi": [
+    {
+     "alg": "y f R f' U' r' U' R U M'",
+     "voti": 80
+    },
+    {
+     "alg": "y2 R U R2 U' R' F R U R U' F'",
+     "voti": 58
+    },
+    {
+     "alg": "F R U R' U' R' F' r U R U' r'",
+     "voti": 33
+    },
+    {
+     "alg": "y2 R U R' U' B' R' F R F' B",
+     "voti": 18
+    }
+   ]
+  },
+  {
+   "caso": "OLL 35",
+   "gruppo": "Fish Shapes",
+   "setup": "R U2' R' F R' F' R2' U2' R'",
+   "algoritmi": [
+    {
+     "alg": "R U2 R2 F R F' R U2 R'",
+     "voti": 57
+    },
+    {
+     "alg": "f R U R' U' f' R U R' U R U2 R'",
+     "voti": 6
+    },
+    {
+     "alg": "R U2 R' d' R' F R U' R' F' R",
+     "voti": 3
+    },
+    {
+     "alg": "y L' U2 L2 F' L' F L' U2 L",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "OLL 36",
+   "gruppo": "W Shapes",
+   "setup": "F' L F L' U' L' U' L U L' U L y2'",
+   "algoritmi": [
+    {
+     "alg": "y R U R2 F' U' F U R2 U2 R'",
+     "voti": 62
+    },
+    {
+     "alg": "y2 L' U' L U' L' U L U L F' L' F",
+     "voti": 54
+    },
+    {
+     "alg": "y2 R U R' F' R U R' U' R' F R U' R' F R F'",
+     "voti": 37
+    },
+    {
+     "alg": "R U R' U' F' U2 F U R U R'",
+     "voti": 19
+    }
+   ]
+  },
+  {
+   "caso": "OLL 37",
+   "gruppo": "Fish Shapes",
+   "setup": "F R U' R' U R U R' F'",
+   "algoritmi": [
+    {
+     "alg": "F R' F' R U R U' R'",
+     "voti": 80
+    },
+    {
+     "alg": "F R U' R' U' R U R' F'",
+     "voti": 70
+    },
+    {
+     "alg": "y F' r U r' U' r' F r",
+     "voti": 9
+    },
+    {
+     "alg": "R F R2 F' R U R2 U' R2",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "OLL 38",
+   "gruppo": "W Shapes",
+   "setup": "F R' F' R U R U R' U' R U' R'",
+   "algoritmi": [
+    {
+     "alg": "R U R' U R U' R' U' R' F R F'",
+     "voti": 93
+    },
+    {
+     "alg": "y F R U' R' S U' R U R' f'",
+     "voti": 7
+    },
+    {
+     "alg": "r U R' U' r' F R U R U' R' F'",
+     "voti": 2
+    },
+    {
+     "alg": "y2 L U L' U L U' L' U' L' B L B'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "OLL 39",
+   "gruppo": "Lightning Shapes",
+   "setup": "L U F' U' L' U L F L' y'",
+   "algoritmi": [
+    {
+     "alg": "y' f' r U r' U' r' F r S",
+     "voti": 47
+    },
+    {
+     "alg": "y' R U R' F' U' F U R U2 R'",
+     "voti": 43
+    },
+    {
+     "alg": "y L F' L' U' L U F U' L'",
+     "voti": 34
+    },
+    {
+     "alg": "y' f' L F L' U' L' U L S",
+     "voti": 17
+    }
+   ]
+  },
+  {
+   "caso": "OLL 40",
+   "gruppo": "Lightning Shapes",
+   "setup": "R' U' F U R U' R' F' R y'",
+   "algoritmi": [
+    {
+     "alg": "y R' F R U R' U' F' U R",
+     "voti": 70
+    },
+    {
+     "alg": "y' f R' F' R U R U' R' S'",
+     "voti": 40
+    },
+    {
+     "alg": "R r D r' U r D' r' U' R'",
+     "voti": 2
+    },
+    {
+     "alg": "y' L' U' L F U F' U' L' U2 L",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "OLL 41",
+   "gruppo": "Awkward Shapes",
+   "setup": "F U R U' R' F' R U2' R' U' R U' R' y2'",
+   "algoritmi": [
+    {
+     "alg": "y2 R U R' U R U2 R' F R U R' U' F'",
+     "voti": 55
+    },
+    {
+     "alg": "y2 F U R2 D R' U' R D' R2 F'",
+     "voti": 21
+    },
+    {
+     "alg": "y' S U' R' F' U' F U R S'",
+     "voti": 12
+    },
+    {
+     "alg": "M U' F' L' U' L U F M'",
+     "voti": 10
+    }
+   ]
+  },
+  {
+   "caso": "OLL 42",
+   "gruppo": "Awkward Shapes",
+   "setup": "F U R U' R' F' R' U2' R U R' U R",
+   "algoritmi": [
+    {
+     "alg": "R' U' R U' R' U2 R F R U R' U' F'",
+     "voti": 42
+    },
+    {
+     "alg": "y F S' R U R' U' F' U S",
+     "voti": 26
+    },
+    {
+     "alg": "y R' F R F' R' F R F' R U R' U' R U R'",
+     "voti": 24
+    },
+    {
+     "alg": "y R' U' F2 u' R U R' D R2 B",
+     "voti": 16
+    }
+   ]
+  },
+  {
+   "caso": "OLL 43",
+   "gruppo": "P Shapes",
+   "setup": "f' U' L' U L f",
+   "algoritmi": [
+    {
+     "alg": "y R' U' F' U F R",
+     "voti": 65
+    },
+    {
+     "alg": "y2 F' U' L' U L F",
+     "voti": 26
+    },
+    {
+     "alg": "f' L' U' L U f",
+     "voti": 25
+    },
+    {
+     "alg": "B' U' R' U R B",
+     "voti": 7
+    }
+   ]
+  },
+  {
+   "caso": "OLL 44",
+   "gruppo": "P Shapes",
+   "setup": "f U R U' R' f'",
+   "algoritmi": [
+    {
+     "alg": "f R U R' U' f'",
+     "voti": 76
+    },
+    {
+     "alg": "y2 F U R U' R' F'",
+     "voti": 69
+    },
+    {
+     "alg": "y R U B U' B' R'",
+     "voti": 6
+    },
+    {
+     "alg": "y' L U F U' F' L'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "OLL 45",
+   "gruppo": "T Shapes",
+   "setup": "F U R U' R' F'",
+   "algoritmi": [
+    {
+     "alg": "F R U R' U' F'",
+     "voti": 105
+    },
+    {
+     "alg": "y R' F' U' F U R",
+     "voti": 17
+    },
+    {
+     "alg": "y2 f U R U' R' f'",
+     "voti": 5
+    },
+    {
+     "alg": "y2 F' L' U' L U F",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "OLL 46",
+   "gruppo": "C Shapes",
+   "setup": "R' U' F R' F' R U R",
+   "algoritmi": [
+    {
+     "alg": "R' U' R' F R F' U R",
+     "voti": 77
+    },
+    {
+     "alg": "R' F' U' F R U' R' U2 R",
+     "voti": 6
+    },
+    {
+     "alg": "y F R U R' U' F' U' R U R' U R U2 R'",
+     "voti": 5
+    },
+    {
+     "alg": "l' U2 L2 F' L' F U L' U l",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "OLL 47",
+   "gruppo": "L Shapes",
+   "setup": "F' U' L' U L U' L' U L F",
+   "algoritmi": [
+    {
+     "alg": "y' F R' F' R U2 R U' R' U R U2 R'",
+     "voti": 41
+    },
+    {
+     "alg": "F' L' U' L U L' U' L U F",
+     "voti": 40
+    },
+    {
+     "alg": "R' U' R' F R F' R' F R F' U R",
+     "voti": 29
+    },
+    {
+     "alg": "y' R' F' U' F U F' U' F U R",
+     "voti": 9
+    }
+   ]
+  },
+  {
+   "caso": "OLL 48",
+   "gruppo": "L Shapes",
+   "setup": "F U R U' R' U R U' R' F'",
+   "algoritmi": [
+    {
+     "alg": "F R U R' U' R U R' U' F'",
+     "voti": 75
+    },
+    {
+     "alg": "y2 f U R U' R' U R U' R' f'",
+     "voti": 8
+    },
+    {
+     "alg": "F l F l' U' l F l' U' F'",
+     "voti": 6
+    },
+    {
+     "alg": "R U2 R' U' R U R' U2 R' F R F'",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "OLL 49",
+   "gruppo": "L Shapes",
+   "setup": "r' U r2' U' r2' U' r2' U r' y2'",
+   "algoritmi": [
+    {
+     "alg": "y2 r U' r2 U r2 U r2 U' r",
+     "voti": 60
+    },
+    {
+     "alg": "l U' l2 U l2 U l2 U' l",
+     "voti": 15
+    },
+    {
+     "alg": "R B' R2 F R2 B R2 F' R",
+     "voti": 8
+    },
+    {
+     "alg": "y2 R' F R' F' R2 U2 B' R B R'",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "OLL 50",
+   "gruppo": "L Shapes",
+   "setup": "r U' r2' U r2' U r2' U' r",
+   "algoritmi": [
+    {
+     "alg": "r' U r2 U' r2 U' r2 U r'",
+     "voti": 52
+    },
+    {
+     "alg": "y2 R' F R2 B' R2 F' R2 B R'",
+     "voti": 11
+    },
+    {
+     "alg": "y' R U2 R' U' R U' R' F R U R' U' F'",
+     "voti": 11
+    },
+    {
+     "alg": "y2 l' U l2 U' l2 U' l2 U l'",
+     "voti": 11
+    }
+   ]
+  },
+  {
+   "caso": "OLL 51",
+   "gruppo": "Line Shapes",
+   "setup": "f U R U' R' U R U' R' f'",
+   "algoritmi": [
+    {
+     "alg": "y2 F U R U' R' U R U' R' F'",
+     "voti": 66
+    },
+    {
+     "alg": "f R U R' U' R U R' U' f'",
+     "voti": 57
+    },
+    {
+     "alg": "y' R' U' R' F R F' R U' R' U2 R",
+     "voti": 5
+    },
+    {
+     "alg": "y r' F' U' F U F' U' F U r",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "OLL 52",
+   "gruppo": "Line Shapes",
+   "setup": "F R U R' d R' U' R U' R'",
+   "algoritmi": [
+    {
+     "alg": "y2 R' F' U' F U' R U R' U R",
+     "voti": 58
+    },
+    {
+     "alg": "R U R' U R U' B U' B' R'",
+     "voti": 44
+    },
+    {
+     "alg": "R U R' U R d' R U' R' F'",
+     "voti": 19
+    },
+    {
+     "alg": "R U R' U R U' y R U' R' F'",
+     "voti": 13
+    }
+   ]
+  },
+  {
+   "caso": "OLL 53",
+   "gruppo": "L Shapes",
+   "setup": "r' U2' R U R' U' R U R' U r",
+   "algoritmi": [
+    {
+     "alg": "r' U' R U' R' U R U' R' U2 r",
+     "voti": 34
+    },
+    {
+     "alg": "y r' U2 R U R' U' R U R' U r",
+     "voti": 26
+    },
+    {
+     "alg": "y2 l' U' L U' L' U L U' L' U2 l",
+     "voti": 25
+    },
+    {
+     "alg": "y' l' U2 L U L' U' L U L' U l",
+     "voti": 13
+    }
+   ]
+  },
+  {
+   "caso": "OLL 54",
+   "gruppo": "L Shapes",
+   "setup": "r U2' R' U' R U R' U' R U' r'",
+   "algoritmi": [
+    {
+     "alg": "r U R' U R U' R' U R U2 r'",
+     "voti": 46
+    },
+    {
+     "alg": "y' r U2 R' U' R U R' U' R U' r'",
+     "voti": 27
+    },
+    {
+     "alg": "y' r U r' R U R' U' R U R' U' r U' r'",
+     "voti": 4
+    },
+    {
+     "alg": "y2 l U L' U L U' L' U L U2 l'",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "OLL 55",
+   "gruppo": "Line Shapes",
+   "setup": "F R' F' U2' R U R' U R2' U2' R'",
+   "algoritmi": [
+    {
+     "alg": "y R' F U R U' R2 F' R2 U R' U' R",
+     "voti": 45
+    },
+    {
+     "alg": "y R' F R U R U' R2 F' R2 U' R' U R U R'",
+     "voti": 35
+    },
+    {
+     "alg": "R U2 R2 U' R U' R' U2 F R F'",
+     "voti": 27
+    },
+    {
+     "alg": "r U2 R2 F R F' U2 r' F R F'",
+     "voti": 20
+    }
+   ]
+  },
+  {
+   "caso": "OLL 56",
+   "gruppo": "Line Shapes",
+   "setup": "r U r' R U R' U' R U R' U' r U' r'",
+   "algoritmi": [
+    {
+     "alg": "r U r' U R U' R' U R U' R' r U' r'",
+     "voti": 34
+    },
+    {
+     "alg": "r U r' U R U' R' M' U R U2 r'",
+     "voti": 32
+    },
+    {
+     "alg": "F R U R' U' R F' r U R' U' r'",
+     "voti": 19
+    },
+    {
+     "alg": "r' U' r U' R' U R U' R' U R r' U r",
+     "voti": 17
+    }
+   ]
+  },
+  {
+   "caso": "OLL 57",
+   "gruppo": "All Corners Oriented",
+   "setup": "r U R' U' M U R U' R'",
+   "algoritmi": [
+    {
+     "alg": "R U R' U' M' U R U' r'",
+     "voti": 97
+    },
+    {
+     "alg": "y R U' R' S' R U R' S",
+     "voti": 12
+    },
+    {
+     "alg": "y R U R' S' R U' R' S",
+     "voti": 10
+    },
+    {
+     "alg": "R U R' U' R' r U R U' r'",
+     "voti": 7
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,972 @@
+{
+ "url": "https://www.speedcubedb.com/a/3x3/CMLL",
+ "preso": "2026-12-24",
+ "casi": [
+  {
+   "caso": "O Adjacent",
+   "gruppo": "Solved",
+   "setup": "R U R2' F' R U R U' R' F R U' R'",
+   "algoritmi": [
+    {
+     "alg": "R U R' F' R U R' U' R' F R2 U' R'",
+     "voti": 32
+    },
+    {
+     "alg": "R U R' U' R' F R2 U' R' U' R U R' F'",
+     "voti": 18
+    },
+    {
+     "alg": "r U R' F' R U R' U' R' F R2 U' r'",
+     "voti": 8
+    },
+    {
+     "alg": "R U2 R' U' R U2 r' F R' F' r",
+     "voti": 6
+    }
+   ]
+  },
+  {
+   "caso": "O Diagonal",
+   "gruppo": "Solved",
+   "setup": "F R' F' R U R U' R' F R U' R' U R U R' F'",
+   "algoritmi": [
+    {
+     "alg": "F R U' R' U' R U R' F' R U R' U' R' F R F'",
+     "voti": 21
+    },
+    {
+     "alg": "R U' R2 F R F' R U' B U2 B' R'",
+     "voti": 13
+    },
+    {
+     "alg": "F R' F R2 U' R' U' R U R' F' R U R' U' F'",
+     "voti": 9
+    },
+    {
+     "alg": "r2 D' r U' r' D r2 F' r' U r F",
+     "voti": 8
+    }
+   ]
+  },
+  {
+   "caso": "H Columns",
+   "gruppo": "H",
+   "setup": "R U R' U R U' R' U R U2' R'",
+   "algoritmi": [
+    {
+     "alg": "U R U R' U R U' R' U R U2 R'",
+     "voti": 25
+    },
+    {
+     "alg": "R U2 R' U' R U R' U' R U' R'",
+     "voti": 12
+    },
+    {
+     "alg": "r U' r' U' r U r' U r U r'",
+     "voti": 4
+    },
+    {
+     "alg": "r U' r' U' r U' r' U r U r'",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "H Rows",
+   "gruppo": "H",
+   "setup": "F U R U' R' U R U' R' U R U' R' F'",
+   "algoritmi": [
+    {
+     "alg": "F R U R' U' R U R' U' R U R' U' F'",
+     "voti": 22
+    },
+    {
+     "alg": "F U R U' R' U R U' R' U R U' R' F'",
+     "voti": 16
+    },
+    {
+     "alg": "F U' R2 D R' U2 R D' R2 U F'",
+     "voti": 5
+    },
+    {
+     "alg": "F R U r' U' R U R' U' R U R' M' U' F'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "H Column",
+   "gruppo": "H",
+   "setup": "F U R U' R' U R U2' R' U' R U R' F' U'",
+   "algoritmi": [
+    {
+     "alg": "R' F2 D R2 U R2 D' F2 R",
+     "voti": 13
+    },
+    {
+     "alg": "U R U2 R2 F R F' U2 R' F R F'",
+     "voti": 12
+    },
+    {
+     "alg": "U' F R U R' U' R U' R' U R U R' F'",
+     "voti": 9
+    },
+    {
+     "alg": "U F R U R' U' F' R U R' U' R' F R F'",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "H Row",
+   "gruppo": "H",
+   "setup": "r' F R F' r U' R' U' R U' R' U",
+   "algoritmi": [
+    {
+     "alg": "U2 r U' r2 D' r U' r' D r2 U r'",
+     "voti": 20
+    },
+    {
+     "alg": "U' R U R' U R U r' F R' F' r",
+     "voti": 7
+    },
+    {
+     "alg": "U' R U R' U R U L' U R' U' L",
+     "voti": 4
+    },
+    {
+     "alg": "U2 R U' R2 D' r U' r' D R2 U R'",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "Pi Right Bar",
+   "gruppo": "Pi",
+   "setup": "F U R U' R' U R U' R' F'",
+   "algoritmi": [
+    {
+     "alg": "F R U R' U' R U R' U' F'",
+     "voti": 13
+    },
+    {
+     "alg": "r' U r2 U' r2 U' r2 U r'",
+     "voti": 6
+    },
+    {
+     "alg": "U2 F U R U' R' U R U' R' F'",
+     "voti": 5
+    },
+    {
+     "alg": "R U2 R2 U' R2 U' R2 U2 R",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "Pi Down Slash",
+   "gruppo": "Pi",
+   "setup": "R U2 R' U' R U R' U2' R' F R F' U'",
+   "algoritmi": [
+    {
+     "alg": "U F R' F' R U2 R U' R' U R U2 R'",
+     "voti": 13
+    },
+    {
+     "alg": "U F U R U' R2 F' R U2 R U2 R'",
+     "voti": 5
+    },
+    {
+     "alg": "U M F R' F' r U2 R U' R' U R U2 R'",
+     "voti": 2
+    },
+    {
+     "alg": "R' U2 R U R' U' R U2 R f' U' f",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "Pi X",
+   "gruppo": "Pi",
+   "setup": "F U R U' R' U F' U' R' F' R U",
+   "algoritmi": [
+    {
+     "alg": "R' F2 D R2 U' R2 D' F2 R",
+     "voti": 18
+    },
+    {
+     "alg": "U' R' F R U F U' R U R' U' F'",
+     "voti": 9
+    },
+    {
+     "alg": "r' F2 D R2 U' R2 D' F2 r",
+     "voti": 2
+    },
+    {
+     "alg": "U' F R U' R' U' R U R' U R U' R' F'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "Pi Up Slash",
+   "gruppo": "Pi",
+   "setup": "F R' F' R U2 R U' R' U R U2' R'",
+   "algoritmi": [
+    {
+     "alg": "R U2 R' U' R U R' U2 R' F R F'",
+     "voti": 16
+    },
+    {
+     "alg": "R U2 R' U2 R' F R2 U R' U' F'",
+     "voti": 4
+    },
+    {
+     "alg": "R U2 R' U' R U R' U2 r' F R F' M'",
+     "voti": 2
+    },
+    {
+     "alg": "R U R' U' R' F R2 U R' U' R U R' U' F'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "Pi Columns",
+   "gruppo": "Pi",
+   "setup": "r U' r2' D' r U' r' D r2 U r' U",
+   "algoritmi": [
+    {
+     "alg": "U' r U' r2 D' r U r' D r2 U r'",
+     "voti": 17
+    },
+    {
+     "alg": "U2 R' F R F' r U' r' U' R U' R'",
+     "voti": 5
+    },
+    {
+     "alg": "U2 R' F R F' r U' R' U' R U' r'",
+     "voti": 5
+    },
+    {
+     "alg": "U2 L' U R U' L U' R' U' R U' R'",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "Pi Left Bar",
+   "gruppo": "Pi",
+   "setup": "R' U2' R U R' F R' F' R U R U",
+   "algoritmi": [
+    {
+     "alg": "U' R' U' R' F R F' R U' R' U2 R",
+     "voti": 15
+    },
+    {
+     "alg": "R' F' U' F U' R U R' U R",
+     "voti": 6
+    },
+    {
+     "alg": "U2 R U R' U R U' B U' B' R'",
+     "voti": 4
+    },
+    {
+     "alg": "U' r U R' U R' F R F' R U' R' U R U2 r'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "U Up Slash",
+   "gruppo": "U",
+   "setup": "R U2' R D R' U2' R D' R2' U2'",
+   "algoritmi": [
+    {
+     "alg": "U2 R2 D R' U2 R D' R' U2 R'",
+     "voti": 15
+    },
+    {
+     "alg": "U2 R r D r' U2 r D' r' U2 R'",
+     "voti": 2
+    },
+    {
+     "alg": "F R' F' U2 R U R U' R' U R' U R",
+     "voti": 1
+    },
+    {
+     "alg": "L2 D L' U2 L D' L' U2 L'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "U Down Slash",
+   "gruppo": "U",
+   "setup": "R' U2' R' D' R U2' R' D R2",
+   "algoritmi": [
+    {
+     "alg": "R2 D' R U2 R' D R U2 R",
+     "voti": 10
+    },
+    {
+     "alg": "R' F R U R' F R U F U2 F'",
+     "voti": 2
+    },
+    {
+     "alg": "U2 L2 D' L U2 L' D L U2 L",
+     "voti": 1
+    },
+    {
+     "alg": "l' U l U l' U l U F U2 F'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "U Bottom Row",
+   "gruppo": "U",
+   "setup": "R' F' R U R2' F2' U' F' U F' R2",
+   "algoritmi": [
+    {
+     "alg": "R' U' R U' R' U2 R2 U R' U R U2 R'",
+     "voti": 11
+    },
+    {
+     "alg": "U' R2 F2 r U r' F R2 U2 r' U' r",
+     "voti": 8
+    },
+    {
+     "alg": "R2 F U' F U F2 R2 U' R' F R",
+     "voti": 7
+    },
+    {
+     "alg": "U2 R U R' U R U2 R2 U' R U' R' U2 R",
+     "voti": 5
+    }
+   ]
+  },
+  {
+   "caso": "U Rows",
+   "gruppo": "U",
+   "setup": "F U R2 D R' U' R D' R2' F' U",
+   "algoritmi": [
+    {
+     "alg": "U' F R2 D R' U R D' R2 U' F'",
+     "voti": 18
+    },
+    {
+     "alg": "F U R2 D R' U' R D' R2 F'",
+     "voti": 4
+    },
+    {
+     "alg": "U' R' U' R F R2 D' R U R' D R2 U' F'",
+     "voti": 3
+    },
+    {
+     "alg": "R' F R U' R' U' R U R' F' R U R' U' R' F R F' R",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "U X",
+   "gruppo": "U",
+   "setup": "r' D' r U r' D r U' r U r' U2'",
+   "algoritmi": [
+    {
+     "alg": "U2 r U' r' U r' D' r U' r' D r",
+     "voti": 12
+    },
+    {
+     "alg": "F R U' R' U R U R' U R U' R' F'",
+     "voti": 7
+    },
+    {
+     "alg": "r' U r' D' r U r' D r U' r",
+     "voti": 4
+    },
+    {
+     "alg": "U' R' D R U' R U' R' U R' D' R",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "U Upper Row",
+   "gruppo": "U",
+   "setup": "F U R U' R' F' U",
+   "algoritmi": [
+    {
+     "alg": "U' F R U R' U' F'",
+     "voti": 17
+    },
+    {
+     "alg": "U F U R U' R' F'",
+     "voti": 7
+    },
+    {
+     "alg": "U' F U' R' U R U F' R' U2 R",
+     "voti": 3
+    },
+    {
+     "alg": "R' F' U' F U R",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "T Left Bar",
+   "gruppo": "T",
+   "setup": "F R' F' r U R U' r' U",
+   "algoritmi": [
+    {
+     "alg": "U' R U R' U' R' F R F'",
+     "voti": 15
+    },
+    {
+     "alg": "U' r U R' U' r' F R F'",
+     "voti": 5
+    },
+    {
+     "alg": "y' R U R' U' R' F R F'",
+     "voti": 1
+    },
+    {
+     "alg": "U L U L' U' L' f U f'",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "T Right Bar",
+   "gruppo": "T",
+   "setup": "F' L F l' U' L' U l U'",
+   "algoritmi": [
+    {
+     "alg": "U L' U' L U L F' L' F",
+     "voti": 7
+    },
+    {
+     "alg": "U r' F' r U r U' r' F",
+     "voti": 7
+    },
+    {
+     "alg": "U' F R U' R' U R U R' F'",
+     "voti": 4
+    },
+    {
+     "alg": "U2 R' U' R' D' R U R' D R2",
+     "voti": 4
+    }
+   ]
+  },
+  {
+   "caso": "T Rows",
+   "gruppo": "T",
+   "setup": "F2' R U' R' U R U R2' F' R F'",
+   "algoritmi": [
+    {
+     "alg": "R U2 R' U' R U' R2 U2 R U R' U R",
+     "voti": 13
+    },
+    {
+     "alg": "F R' F R2 U' R' U' R U R' F2",
+     "voti": 11
+    },
+    {
+     "alg": "r' U r U2 R2 F' r U' r' F2 R2",
+     "voti": 1
+    },
+    {
+     "alg": "U' R U R' U R U2 R2 F' r U' r' F2 R",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "T Bottom Row",
+   "gruppo": "T",
+   "setup": "R' F R' F' R2 U2 r' U' r",
+   "algoritmi": [
+    {
+     "alg": "r' U r U2 R2 F R F' R",
+     "voti": 13
+    },
+    {
+     "alg": "R U R2 F R F' U r U r'",
+     "voti": 7
+    },
+    {
+     "alg": "U2 r U' r' U' F R' F' R2 U' R'",
+     "voti": 3
+    },
+    {
+     "alg": "R' U r U2 R2 F R F' r",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "T Top Row",
+   "gruppo": "T",
+   "setup": "r U' r' U r' D' r U' r' D r",
+   "algoritmi": [
+    {
+     "alg": "r' D' r U r' D r U' r U r'",
+     "voti": 15
+    },
+    {
+     "alg": "U R' D R U' R U R' U R' D' R",
+     "voti": 4
+    },
+    {
+     "alg": "U2 F R U R' U' R U' R' U' R U R' F'",
+     "voti": 3
+    },
+    {
+     "alg": "R F R' U' R F' R' U R' F' R",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "T Columns",
+   "gruppo": "T",
+   "setup": "R' U R2 D r' U2' r D' R2' U' R",
+   "algoritmi": [
+    {
+     "alg": "U2 r U' r2 D' r U2 r' D r2 U r'",
+     "voti": 15
+    },
+    {
+     "alg": "U2 r2 D' r U r' D r2 U' r' U' r",
+     "voti": 5
+    },
+    {
+     "alg": "R' U R2 D r' U2 r D' R2 U' R",
+     "voti": 3
+    },
+    {
+     "alg": "U2 R' F R2 F R' U2 R F' R2 F' R",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "Sune Left Bar",
+   "gruppo": "Sune",
+   "setup": "R U2' R' U' R U' R' U'",
+   "algoritmi": [
+    {
+     "alg": "U R U R' U R U2 R'",
+     "voti": 15
+    },
+    {
+     "alg": "R' U2 R U R' U R",
+     "voti": 3
+    },
+    {
+     "alg": "U r U R' U R U2 r'",
+     "voti": 3
+    },
+    {
+     "alg": "U' L U L' U L U2 L'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "Sune X",
+   "gruppo": "Sune",
+   "setup": "F' L F L' U2 L' U2' L U'",
+   "algoritmi": [
+    {
+     "alg": "U L' U2 L U2 r U' r' F",
+     "voti": 7
+    },
+    {
+     "alg": "U r' F2 r U2 r U' r' F",
+     "voti": 7
+    },
+    {
+     "alg": "U L' U2 L U2 L F' L' F",
+     "voti": 4
+    },
+    {
+     "alg": "U R' F2 R U2 R U' r' F M'",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "Sune Up Slash",
+   "gruppo": "Sune",
+   "setup": "R U2 R' U2' R' F R F' U'",
+   "algoritmi": [
+    {
+     "alg": "U F R' F' R U2 R U2 R'",
+     "voti": 11
+    },
+    {
+     "alg": "U M F R' F' R U2 R U2 r'",
+     "voti": 2
+    },
+    {
+     "alg": "U M F R' F' r U2 R U2 R'",
+     "voti": 2
+    },
+    {
+     "alg": "U F U R U' R2 F' R U R U' R'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "Sune Columns",
+   "gruppo": "Sune",
+   "setup": "R2 D R' U R D' R' U R' U' R U' R'",
+   "algoritmi": [
+    {
+     "alg": "U R U R' U' R' F R F' R U R' U R U2 R'",
+     "voti": 9
+    },
+    {
+     "alg": "R U R' U R U' R D R' U' R D' R2",
+     "voti": 6
+    },
+    {
+     "alg": "U2 r' F' r2 U R' F' r' F R2 U' R'",
+     "voti": 4
+    },
+    {
+     "alg": "F R' U2 R F' R' F U2 F' R",
+     "voti": 3
+    }
+   ]
+  },
+  {
+   "caso": "Sune Right Bar",
+   "gruppo": "Sune",
+   "setup": "R U2 R' F R' F' R U' R U' R' U",
+   "algoritmi": [
+    {
+     "alg": "U' R U R' U R' F R F' R U2 R'",
+     "voti": 20
+    },
+    {
+     "alg": "U' R U R' U r' F R F' r U2 R'",
+     "voti": 3
+    },
+    {
+     "alg": "U' R U R' F' R U R' U R U2 R' F R U' R'",
+     "voti": 1
+    },
+    {
+     "alg": "U L U L' U z' U' L D L' U z U2 L'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "Sune Down Slash",
+   "gruppo": "Sune",
+   "setup": "L' U R U' L U R' U'",
+   "algoritmi": [
+    {
+     "alg": "U r U' r' F R' F' R",
+     "voti": 13
+    },
+    {
+     "alg": "U R U' r' F R' F' r",
+     "voti": 8
+    },
+    {
+     "alg": "U R U' L' U R' U' L",
+     "voti": 6
+    },
+    {
+     "alg": "U' L U' R' U L' U' R",
+     "voti": 0
+    }
+   ]
+  },
+  {
+   "caso": "Anti Sune Right Bar",
+   "gruppo": "Anti Sune",
+   "setup": "R' U2 R U R' U R U'",
+   "algoritmi": [
+    {
+     "alg": "U R' U' R U' R' U2 R",
+     "voti": 10
+    },
+    {
+     "alg": "U2 R U2 R' U' R U' R'",
+     "voti": 6
+    },
+    {
+     "alg": "U' L' U' L U' L' U2 L",
+     "voti": 3
+    },
+    {
+     "alg": "U r' U' R U' R' U2 r",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "Anti Sune Columns",
+   "gruppo": "Anti Sune",
+   "setup": "R U R' U R U' R D R' U' R D' R2' U",
+   "algoritmi": [
+    {
+     "alg": "U2 R U R2 F' r F R U' r2 F r",
+     "voti": 8
+    },
+    {
+     "alg": "U' R2 D R' U R D' R' U R' U' R U' R'",
+     "voti": 7
+    },
+    {
+     "alg": "U2 R' U' R U' R' U R' D' R U R' D R2",
+     "voti": 7
+    },
+    {
+     "alg": "U' R' F U2 F' R F R' U2 R F'",
+     "voti": 6
+    }
+   ]
+  },
+  {
+   "caso": "Anti Sune Down Slash",
+   "gruppo": "Anti Sune",
+   "setup": "L' U2' L U2 L F' L' F U",
+   "algoritmi": [
+    {
+     "alg": "U' F' L F L' U2 L' U2 L",
+     "voti": 7
+    },
+    {
+     "alg": "U' F' r U r' U2 r' F2 r",
+     "voti": 7
+    },
+    {
+     "alg": "U' F' r U r' U2 L' U2 L",
+     "voti": 2
+    },
+    {
+     "alg": "U2 F R U' R' U R U2 R' U' F'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "Anti Sune X",
+   "gruppo": "Anti Sune",
+   "setup": "F R' F' R U2' R U2 R' U",
+   "algoritmi": [
+    {
+     "alg": "U' R U2 R' U2 R' F R F'",
+     "voti": 12
+    },
+    {
+     "alg": "U' R U2 R' U2 r' F R F' M'",
+     "voti": 2
+    },
+    {
+     "alg": "U' R U R' U' R' F R2 U R' U' F'",
+     "voti": 1
+    },
+    {
+     "alg": "U' r U2 R' U2 R' F R F' M'",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "Anti Sune Up Slash",
+   "gruppo": "Anti Sune",
+   "setup": "R U' L' U R' U' L U",
+   "algoritmi": [
+    {
+     "alg": "U' R' F R F' r U r'",
+     "voti": 11
+    },
+    {
+     "alg": "U' r' F R F' r U R'",
+     "voti": 7
+    },
+    {
+     "alg": "U' L' U R U' L U R'",
+     "voti": 3
+    },
+    {
+     "alg": "U R' U L U' R U L'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "Anti Sune Left Bar",
+   "gruppo": "Anti Sune",
+   "setup": "R' U' F R' F' R U' R U R' U R",
+   "algoritmi": [
+    {
+     "alg": "U R U2 R' F R' F' R U' R U' R'",
+     "voti": 8
+    },
+    {
+     "alg": "R' U' R U' R' U R' F R F' U R",
+     "voti": 5
+    },
+    {
+     "alg": "U R U2 r' F R' F' r U' R U' R'",
+     "voti": 3
+    },
+    {
+     "alg": "U L' U' L U' L F' L' F L' U2 L",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "L Best",
+   "gruppo": "L",
+   "setup": "R' U' R' D' R U R' D R2",
+   "algoritmi": [
+    {
+     "alg": "U' F' r U r' U' r' F r",
+     "voti": 8
+    },
+    {
+     "alg": "U2 F R U' R' U' R U R' F'",
+     "voti": 7
+    },
+    {
+     "alg": "R2 D' R U' R' D R U R",
+     "voti": 2
+    },
+    {
+     "alg": "U' F' L F L' U' L' U L",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "L Good",
+   "gruppo": "L",
+   "setup": "r U R' U' r' F R F' U2'",
+   "algoritmi": [
+    {
+     "alg": "U2 F R' F' R U R U' R'",
+     "voti": 10
+    },
+    {
+     "alg": "U2 F R' F' r U R U' r'",
+     "voti": 3
+    },
+    {
+     "alg": "U2 R U R' U' R' F R F' R U R' U' R' F R F'",
+     "voti": 1
+    },
+    {
+     "alg": "U' r U' r' U' F' U F",
+     "voti": 1
+    }
+   ]
+  },
+  {
+   "caso": "L Pure",
+   "gruppo": "L",
+   "setup": "R U R' U R U' R' U R U' R' U R U2' R'",
+   "algoritmi": [
+    {
+     "alg": "R U R' U R U' R' U R U' R' U R U2 R'",
+     "voti": 9
+    },
+    {
+     "alg": "R U2 R' U' R U R' U' R U R' U' R U' R'",
+     "voti": 6
+    },
+    {
+     "alg": "U' R' U2 R U R' U' R U R' U' R U R' U R",
+     "voti": 3
+    },
+    {
+     "alg": "R U R' U r U' R' U R U' R' U R U2 r'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "L Front Commutator",
+   "gruppo": "L",
+   "setup": "F R' F' R U2' F R' F' R U' R U' R'",
+   "algoritmi": [
+    {
+     "alg": "U2 R U2 R D R' U2 R D' R2",
+     "voti": 9
+    },
+    {
+     "alg": "U2 R U2 r D r' U2 r D' r' R'",
+     "voti": 3
+    },
+    {
+     "alg": "R U R' U R' F R F' U2 R' F R F'",
+     "voti": 2
+    },
+    {
+     "alg": "U r' D' r U2 r' D r U2 r U r'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "L Diagonal",
+   "gruppo": "L",
+   "setup": "R2' F' R U R U' R' F R U' R' U R",
+   "algoritmi": [
+    {
+     "alg": "U2 R U2 R2 F R F' R U2 R'",
+     "voti": 9
+    },
+    {
+     "alg": "U2 r U2 R2 F R F' R U2 r'",
+     "voti": 3
+    },
+    {
+     "alg": "R' U' R U R' F' R U R' U' R' F R2",
+     "voti": 2
+    },
+    {
+     "alg": "U R U2 R' F R' F' R2 U2 R'",
+     "voti": 2
+    }
+   ]
+  },
+  {
+   "caso": "L Back Commutator",
+   "gruppo": "L",
+   "setup": "R2' D' R U2' R' D R U2' R U'",
+   "algoritmi": [
+    {
+     "alg": "U R' U2 R' D' R U2 R' D R2",
+     "voti": 9
+    },
+    {
+     "alg": "U2 R U R' U' R' F R2 U' R' U R U R' F'",
+     "voti": 2
+    },
+    {
+     "alg": "U2 r D r' U2 r D' r' U2 r' U' r",
+     "voti": 2
+    },
+    {
+     "alg": "U R' U2 r' D' r U2 r' D r R",
+     "voti": 2
+    }
+   ]
+  }
+ ]
+}
